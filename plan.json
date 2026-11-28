@@ -1,0 +1,8702 @@
+[
+  {
+    "date": "2027-01-01",
+    "passage": "Gênesis 1–4",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 1,
+        "id": 1,
+        "apiId": "GEN.1"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 2,
+        "id": 2,
+        "apiId": "GEN.2"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 3,
+        "id": 3,
+        "apiId": "GEN.3"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 4,
+        "id": 4,
+        "apiId": "GEN.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "passage": "Gênesis 5–8",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 5,
+        "id": 5,
+        "apiId": "GEN.5"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 6,
+        "id": 6,
+        "apiId": "GEN.6"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 7,
+        "id": 7,
+        "apiId": "GEN.7"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 8,
+        "id": 8,
+        "apiId": "GEN.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-05",
+    "passage": "Gênesis 9–11; Jó 1",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 9,
+        "id": 9,
+        "apiId": "GEN.9"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 10,
+        "id": 10,
+        "apiId": "GEN.10"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 11,
+        "id": 11,
+        "apiId": "GEN.11"
+      },
+      {
+        "book": "Jó",
+        "chapter": 1,
+        "id": 12,
+        "apiId": "JOB.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "passage": "Jó 2–6",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 2,
+        "id": 13,
+        "apiId": "JOB.2"
+      },
+      {
+        "book": "Jó",
+        "chapter": 3,
+        "id": 14,
+        "apiId": "JOB.3"
+      },
+      {
+        "book": "Jó",
+        "chapter": 4,
+        "id": 15,
+        "apiId": "JOB.4"
+      },
+      {
+        "book": "Jó",
+        "chapter": 5,
+        "id": 16,
+        "apiId": "JOB.5"
+      },
+      {
+        "book": "Jó",
+        "chapter": 6,
+        "id": 17,
+        "apiId": "JOB.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-07",
+    "passage": "Jó 7–11",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 7,
+        "id": 18,
+        "apiId": "JOB.7"
+      },
+      {
+        "book": "Jó",
+        "chapter": 8,
+        "id": 19,
+        "apiId": "JOB.8"
+      },
+      {
+        "book": "Jó",
+        "chapter": 9,
+        "id": 20,
+        "apiId": "JOB.9"
+      },
+      {
+        "book": "Jó",
+        "chapter": 10,
+        "id": 21,
+        "apiId": "JOB.10"
+      },
+      {
+        "book": "Jó",
+        "chapter": 11,
+        "id": 22,
+        "apiId": "JOB.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "passage": "Jó 12–16",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 12,
+        "id": 23,
+        "apiId": "JOB.12"
+      },
+      {
+        "book": "Jó",
+        "chapter": 13,
+        "id": 24,
+        "apiId": "JOB.13"
+      },
+      {
+        "book": "Jó",
+        "chapter": 14,
+        "id": 25,
+        "apiId": "JOB.14"
+      },
+      {
+        "book": "Jó",
+        "chapter": 15,
+        "id": 26,
+        "apiId": "JOB.15"
+      },
+      {
+        "book": "Jó",
+        "chapter": 16,
+        "id": 27,
+        "apiId": "JOB.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-11",
+    "passage": "Jó 17–21",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 17,
+        "id": 28,
+        "apiId": "JOB.17"
+      },
+      {
+        "book": "Jó",
+        "chapter": 18,
+        "id": 29,
+        "apiId": "JOB.18"
+      },
+      {
+        "book": "Jó",
+        "chapter": 19,
+        "id": 30,
+        "apiId": "JOB.19"
+      },
+      {
+        "book": "Jó",
+        "chapter": 20,
+        "id": 31,
+        "apiId": "JOB.20"
+      },
+      {
+        "book": "Jó",
+        "chapter": 21,
+        "id": 32,
+        "apiId": "JOB.21"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-12",
+    "passage": "Jó 22–26",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 22,
+        "id": 33,
+        "apiId": "JOB.22"
+      },
+      {
+        "book": "Jó",
+        "chapter": 23,
+        "id": 34,
+        "apiId": "JOB.23"
+      },
+      {
+        "book": "Jó",
+        "chapter": 24,
+        "id": 35,
+        "apiId": "JOB.24"
+      },
+      {
+        "book": "Jó",
+        "chapter": 25,
+        "id": 36,
+        "apiId": "JOB.25"
+      },
+      {
+        "book": "Jó",
+        "chapter": 26,
+        "id": 37,
+        "apiId": "JOB.26"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-13",
+    "passage": "Jó 27–31",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 27,
+        "id": 38,
+        "apiId": "JOB.27"
+      },
+      {
+        "book": "Jó",
+        "chapter": 28,
+        "id": 39,
+        "apiId": "JOB.28"
+      },
+      {
+        "book": "Jó",
+        "chapter": 29,
+        "id": 40,
+        "apiId": "JOB.29"
+      },
+      {
+        "book": "Jó",
+        "chapter": 30,
+        "id": 41,
+        "apiId": "JOB.30"
+      },
+      {
+        "book": "Jó",
+        "chapter": 31,
+        "id": 42,
+        "apiId": "JOB.31"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-14",
+    "passage": "Jó 32–36",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 32,
+        "id": 43,
+        "apiId": "JOB.32"
+      },
+      {
+        "book": "Jó",
+        "chapter": 33,
+        "id": 44,
+        "apiId": "JOB.33"
+      },
+      {
+        "book": "Jó",
+        "chapter": 34,
+        "id": 45,
+        "apiId": "JOB.34"
+      },
+      {
+        "book": "Jó",
+        "chapter": 35,
+        "id": 46,
+        "apiId": "JOB.35"
+      },
+      {
+        "book": "Jó",
+        "chapter": 36,
+        "id": 47,
+        "apiId": "JOB.36"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-15",
+    "passage": "Jó 37–41",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 37,
+        "id": 48,
+        "apiId": "JOB.37"
+      },
+      {
+        "book": "Jó",
+        "chapter": 38,
+        "id": 49,
+        "apiId": "JOB.38"
+      },
+      {
+        "book": "Jó",
+        "chapter": 39,
+        "id": 50,
+        "apiId": "JOB.39"
+      },
+      {
+        "book": "Jó",
+        "chapter": 40,
+        "id": 51,
+        "apiId": "JOB.40"
+      },
+      {
+        "book": "Jó",
+        "chapter": 41,
+        "id": 52,
+        "apiId": "JOB.41"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-18",
+    "passage": "Jó 42; Gênesis 12–14",
+    "chapters": [
+      {
+        "book": "Jó",
+        "chapter": 42,
+        "id": 53,
+        "apiId": "JOB.42"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 12,
+        "id": 54,
+        "apiId": "GEN.12"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 13,
+        "id": 55,
+        "apiId": "GEN.13"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 14,
+        "id": 56,
+        "apiId": "GEN.14"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-19",
+    "passage": "Gênesis 15–18",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 15,
+        "id": 57,
+        "apiId": "GEN.15"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 16,
+        "id": 58,
+        "apiId": "GEN.16"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 17,
+        "id": 59,
+        "apiId": "GEN.17"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 18,
+        "id": 60,
+        "apiId": "GEN.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-20",
+    "passage": "Gênesis 19–22",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 19,
+        "id": 61,
+        "apiId": "GEN.19"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 20,
+        "id": 62,
+        "apiId": "GEN.20"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 21,
+        "id": 63,
+        "apiId": "GEN.21"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 22,
+        "id": 64,
+        "apiId": "GEN.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-21",
+    "passage": "Gênesis 23–25",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 23,
+        "id": 65,
+        "apiId": "GEN.23"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 24,
+        "id": 66,
+        "apiId": "GEN.24"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 25,
+        "id": 67,
+        "apiId": "GEN.25"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-22",
+    "passage": "Gênesis 26–29",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 26,
+        "id": 68,
+        "apiId": "GEN.26"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 27,
+        "id": 69,
+        "apiId": "GEN.27"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 28,
+        "id": 70,
+        "apiId": "GEN.28"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 29,
+        "id": 71,
+        "apiId": "GEN.29"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-25",
+    "passage": "Gênesis 30–33",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 30,
+        "id": 72,
+        "apiId": "GEN.30"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 31,
+        "id": 73,
+        "apiId": "GEN.31"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 32,
+        "id": 74,
+        "apiId": "GEN.32"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 33,
+        "id": 75,
+        "apiId": "GEN.33"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-26",
+    "passage": "Gênesis 34–37",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 34,
+        "id": 76,
+        "apiId": "GEN.34"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 35,
+        "id": 77,
+        "apiId": "GEN.35"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 36,
+        "id": 78,
+        "apiId": "GEN.36"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 37,
+        "id": 79,
+        "apiId": "GEN.37"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-27",
+    "passage": "Gênesis 38–41",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 38,
+        "id": 80,
+        "apiId": "GEN.38"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 39,
+        "id": 81,
+        "apiId": "GEN.39"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 40,
+        "id": 82,
+        "apiId": "GEN.40"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 41,
+        "id": 83,
+        "apiId": "GEN.41"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-28",
+    "passage": "Gênesis 42–45",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 42,
+        "id": 84,
+        "apiId": "GEN.42"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 43,
+        "id": 85,
+        "apiId": "GEN.43"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 44,
+        "id": 86,
+        "apiId": "GEN.44"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 45,
+        "id": 87,
+        "apiId": "GEN.45"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-29",
+    "passage": "Gênesis 46–49",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 46,
+        "id": 88,
+        "apiId": "GEN.46"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 47,
+        "id": 89,
+        "apiId": "GEN.47"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 48,
+        "id": 90,
+        "apiId": "GEN.48"
+      },
+      {
+        "book": "Gênesis",
+        "chapter": 49,
+        "id": 91,
+        "apiId": "GEN.49"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-01",
+    "passage": "Gênesis 50; Êxodo 1–3",
+    "chapters": [
+      {
+        "book": "Gênesis",
+        "chapter": 50,
+        "id": 92,
+        "apiId": "GEN.50"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 1,
+        "id": 93,
+        "apiId": "EXO.1"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 2,
+        "id": 94,
+        "apiId": "EXO.2"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 3,
+        "id": 95,
+        "apiId": "EXO.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-02",
+    "passage": "Êxodo 4–7",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 4,
+        "id": 96,
+        "apiId": "EXO.4"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 5,
+        "id": 97,
+        "apiId": "EXO.5"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 6,
+        "id": 98,
+        "apiId": "EXO.6"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 7,
+        "id": 99,
+        "apiId": "EXO.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-03",
+    "passage": "Êxodo 8–11",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 8,
+        "id": 100,
+        "apiId": "EXO.8"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 9,
+        "id": 101,
+        "apiId": "EXO.9"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 10,
+        "id": 102,
+        "apiId": "EXO.10"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 11,
+        "id": 103,
+        "apiId": "EXO.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-04",
+    "passage": "Êxodo 12–15",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 12,
+        "id": 104,
+        "apiId": "EXO.12"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 13,
+        "id": 105,
+        "apiId": "EXO.13"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 14,
+        "id": 106,
+        "apiId": "EXO.14"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 15,
+        "id": 107,
+        "apiId": "EXO.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-05",
+    "passage": "Êxodo 16–19",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 16,
+        "id": 108,
+        "apiId": "EXO.16"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 17,
+        "id": 109,
+        "apiId": "EXO.17"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 18,
+        "id": 110,
+        "apiId": "EXO.18"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 19,
+        "id": 111,
+        "apiId": "EXO.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-08",
+    "passage": "Êxodo 20–23",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 20,
+        "id": 112,
+        "apiId": "EXO.20"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 21,
+        "id": 113,
+        "apiId": "EXO.21"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 22,
+        "id": 114,
+        "apiId": "EXO.22"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 23,
+        "id": 115,
+        "apiId": "EXO.23"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-09",
+    "passage": "Êxodo 24–27",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 24,
+        "id": 116,
+        "apiId": "EXO.24"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 25,
+        "id": 117,
+        "apiId": "EXO.25"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 26,
+        "id": 118,
+        "apiId": "EXO.26"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 27,
+        "id": 119,
+        "apiId": "EXO.27"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-10",
+    "passage": "Êxodo 28–31",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 28,
+        "id": 120,
+        "apiId": "EXO.28"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 29,
+        "id": 121,
+        "apiId": "EXO.29"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 30,
+        "id": 122,
+        "apiId": "EXO.30"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 31,
+        "id": 123,
+        "apiId": "EXO.31"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-11",
+    "passage": "Êxodo 32–35",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 32,
+        "id": 124,
+        "apiId": "EXO.32"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 33,
+        "id": 125,
+        "apiId": "EXO.33"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 34,
+        "id": 126,
+        "apiId": "EXO.34"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 35,
+        "id": 127,
+        "apiId": "EXO.35"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-12",
+    "passage": "Êxodo 36–39",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 36,
+        "id": 128,
+        "apiId": "EXO.36"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 37,
+        "id": 129,
+        "apiId": "EXO.37"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 38,
+        "id": 130,
+        "apiId": "EXO.38"
+      },
+      {
+        "book": "Êxodo",
+        "chapter": 39,
+        "id": 131,
+        "apiId": "EXO.39"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-15",
+    "passage": "Êxodo 40; Levítico 1–3",
+    "chapters": [
+      {
+        "book": "Êxodo",
+        "chapter": 40,
+        "id": 132,
+        "apiId": "EXO.40"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 1,
+        "id": 133,
+        "apiId": "LEV.1"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 2,
+        "id": 134,
+        "apiId": "LEV.2"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 3,
+        "id": 135,
+        "apiId": "LEV.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-16",
+    "passage": "Levítico 4–7",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 4,
+        "id": 136,
+        "apiId": "LEV.4"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 5,
+        "id": 137,
+        "apiId": "LEV.5"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 6,
+        "id": 138,
+        "apiId": "LEV.6"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 7,
+        "id": 139,
+        "apiId": "LEV.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-17",
+    "passage": "Levítico 8–11",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 8,
+        "id": 140,
+        "apiId": "LEV.8"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 9,
+        "id": 141,
+        "apiId": "LEV.9"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 10,
+        "id": 142,
+        "apiId": "LEV.10"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 11,
+        "id": 143,
+        "apiId": "LEV.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-18",
+    "passage": "Levítico 12–15",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 12,
+        "id": 144,
+        "apiId": "LEV.12"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 13,
+        "id": 145,
+        "apiId": "LEV.13"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 14,
+        "id": 146,
+        "apiId": "LEV.14"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 15,
+        "id": 147,
+        "apiId": "LEV.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-19",
+    "passage": "Levítico 16–19",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 16,
+        "id": 148,
+        "apiId": "LEV.16"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 17,
+        "id": 149,
+        "apiId": "LEV.17"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 18,
+        "id": 150,
+        "apiId": "LEV.18"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 19,
+        "id": 151,
+        "apiId": "LEV.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-22",
+    "passage": "Levítico 20–23",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 20,
+        "id": 152,
+        "apiId": "LEV.20"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 21,
+        "id": 153,
+        "apiId": "LEV.21"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 22,
+        "id": 154,
+        "apiId": "LEV.22"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 23,
+        "id": 155,
+        "apiId": "LEV.23"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-23",
+    "passage": "Levítico 24–27",
+    "chapters": [
+      {
+        "book": "Levítico",
+        "chapter": 24,
+        "id": 156,
+        "apiId": "LEV.24"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 25,
+        "id": 157,
+        "apiId": "LEV.25"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 26,
+        "id": 158,
+        "apiId": "LEV.26"
+      },
+      {
+        "book": "Levítico",
+        "chapter": 27,
+        "id": 159,
+        "apiId": "LEV.27"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-24",
+    "passage": "Números 1–3",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 1,
+        "id": 160,
+        "apiId": "NUM.1"
+      },
+      {
+        "book": "Números",
+        "chapter": 2,
+        "id": 161,
+        "apiId": "NUM.2"
+      },
+      {
+        "book": "Números",
+        "chapter": 3,
+        "id": 162,
+        "apiId": "NUM.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-25",
+    "passage": "Números 4–6",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 4,
+        "id": 163,
+        "apiId": "NUM.4"
+      },
+      {
+        "book": "Números",
+        "chapter": 5,
+        "id": 164,
+        "apiId": "NUM.5"
+      },
+      {
+        "book": "Números",
+        "chapter": 6,
+        "id": 165,
+        "apiId": "NUM.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-26",
+    "passage": "Números 7–8",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 7,
+        "id": 166,
+        "apiId": "NUM.7"
+      },
+      {
+        "book": "Números",
+        "chapter": 8,
+        "id": 167,
+        "apiId": "NUM.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-01",
+    "passage": "Números 9–11",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 9,
+        "id": 168,
+        "apiId": "NUM.9"
+      },
+      {
+        "book": "Números",
+        "chapter": 10,
+        "id": 169,
+        "apiId": "NUM.10"
+      },
+      {
+        "book": "Números",
+        "chapter": 11,
+        "id": 170,
+        "apiId": "NUM.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-02",
+    "passage": "Números 12–14",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 12,
+        "id": 171,
+        "apiId": "NUM.12"
+      },
+      {
+        "book": "Números",
+        "chapter": 13,
+        "id": 172,
+        "apiId": "NUM.13"
+      },
+      {
+        "book": "Números",
+        "chapter": 14,
+        "id": 173,
+        "apiId": "NUM.14"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-03",
+    "passage": "Números 15–17",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 15,
+        "id": 174,
+        "apiId": "NUM.15"
+      },
+      {
+        "book": "Números",
+        "chapter": 16,
+        "id": 175,
+        "apiId": "NUM.16"
+      },
+      {
+        "book": "Números",
+        "chapter": 17,
+        "id": 176,
+        "apiId": "NUM.17"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-04",
+    "passage": "Números 18–20",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 18,
+        "id": 177,
+        "apiId": "NUM.18"
+      },
+      {
+        "book": "Números",
+        "chapter": 19,
+        "id": 178,
+        "apiId": "NUM.19"
+      },
+      {
+        "book": "Números",
+        "chapter": 20,
+        "id": 179,
+        "apiId": "NUM.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-05",
+    "passage": "Números 21–23",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 21,
+        "id": 180,
+        "apiId": "NUM.21"
+      },
+      {
+        "book": "Números",
+        "chapter": 22,
+        "id": 181,
+        "apiId": "NUM.22"
+      },
+      {
+        "book": "Números",
+        "chapter": 23,
+        "id": 182,
+        "apiId": "NUM.23"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-08",
+    "passage": "Números 24–26",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 24,
+        "id": 183,
+        "apiId": "NUM.24"
+      },
+      {
+        "book": "Números",
+        "chapter": 25,
+        "id": 184,
+        "apiId": "NUM.25"
+      },
+      {
+        "book": "Números",
+        "chapter": 26,
+        "id": 185,
+        "apiId": "NUM.26"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-09",
+    "passage": "Números 27–29",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 27,
+        "id": 186,
+        "apiId": "NUM.27"
+      },
+      {
+        "book": "Números",
+        "chapter": 28,
+        "id": 187,
+        "apiId": "NUM.28"
+      },
+      {
+        "book": "Números",
+        "chapter": 29,
+        "id": 188,
+        "apiId": "NUM.29"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-10",
+    "passage": "Números 30–32",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 30,
+        "id": 189,
+        "apiId": "NUM.30"
+      },
+      {
+        "book": "Números",
+        "chapter": 31,
+        "id": 190,
+        "apiId": "NUM.31"
+      },
+      {
+        "book": "Números",
+        "chapter": 32,
+        "id": 191,
+        "apiId": "NUM.32"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-11",
+    "passage": "Números 33–35",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 33,
+        "id": 192,
+        "apiId": "NUM.33"
+      },
+      {
+        "book": "Números",
+        "chapter": 34,
+        "id": 193,
+        "apiId": "NUM.34"
+      },
+      {
+        "book": "Números",
+        "chapter": 35,
+        "id": 194,
+        "apiId": "NUM.35"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-12",
+    "passage": "Números 36; Deuteronômio 1–3",
+    "chapters": [
+      {
+        "book": "Números",
+        "chapter": 36,
+        "id": 195,
+        "apiId": "NUM.36"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 1,
+        "id": 196,
+        "apiId": "DEU.1"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 2,
+        "id": 197,
+        "apiId": "DEU.2"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 3,
+        "id": 198,
+        "apiId": "DEU.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-15",
+    "passage": "Deuteronômio 4–7",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 4,
+        "id": 199,
+        "apiId": "DEU.4"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 5,
+        "id": 200,
+        "apiId": "DEU.5"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 6,
+        "id": 201,
+        "apiId": "DEU.6"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 7,
+        "id": 202,
+        "apiId": "DEU.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-16",
+    "passage": "Deuteronômio 8–11",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 8,
+        "id": 203,
+        "apiId": "DEU.8"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 9,
+        "id": 204,
+        "apiId": "DEU.9"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 10,
+        "id": 205,
+        "apiId": "DEU.10"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 11,
+        "id": 206,
+        "apiId": "DEU.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-17",
+    "passage": "Deuteronômio 12–15",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 12,
+        "id": 207,
+        "apiId": "DEU.12"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 13,
+        "id": 208,
+        "apiId": "DEU.13"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 14,
+        "id": 209,
+        "apiId": "DEU.14"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 15,
+        "id": 210,
+        "apiId": "DEU.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-18",
+    "passage": "Deuteronômio 16–19",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 16,
+        "id": 211,
+        "apiId": "DEU.16"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 17,
+        "id": 212,
+        "apiId": "DEU.17"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 18,
+        "id": 213,
+        "apiId": "DEU.18"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 19,
+        "id": 214,
+        "apiId": "DEU.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-19",
+    "passage": "Deuteronômio 20–23",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 20,
+        "id": 215,
+        "apiId": "DEU.20"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 21,
+        "id": 216,
+        "apiId": "DEU.21"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 22,
+        "id": 217,
+        "apiId": "DEU.22"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 23,
+        "id": 218,
+        "apiId": "DEU.23"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-22",
+    "passage": "Deuteronômio 24–27",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 24,
+        "id": 219,
+        "apiId": "DEU.24"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 25,
+        "id": 220,
+        "apiId": "DEU.25"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 26,
+        "id": 221,
+        "apiId": "DEU.26"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 27,
+        "id": 222,
+        "apiId": "DEU.27"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-23",
+    "passage": "Deuteronômio 28–30",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 28,
+        "id": 223,
+        "apiId": "DEU.28"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 29,
+        "id": 224,
+        "apiId": "DEU.29"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 30,
+        "id": 225,
+        "apiId": "DEU.30"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-24",
+    "passage": "Deuteronômio 31–34",
+    "chapters": [
+      {
+        "book": "Deuteronômio",
+        "chapter": 31,
+        "id": 226,
+        "apiId": "DEU.31"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 32,
+        "id": 227,
+        "apiId": "DEU.32"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 33,
+        "id": 228,
+        "apiId": "DEU.33"
+      },
+      {
+        "book": "Deuteronômio",
+        "chapter": 34,
+        "id": 229,
+        "apiId": "DEU.34"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-25",
+    "passage": "Salmos 90; Josué 1–4",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 90,
+        "id": 230,
+        "apiId": "PSA.90"
+      },
+      {
+        "book": "Josué",
+        "chapter": 1,
+        "id": 231,
+        "apiId": "JOS.1"
+      },
+      {
+        "book": "Josué",
+        "chapter": 2,
+        "id": 232,
+        "apiId": "JOS.2"
+      },
+      {
+        "book": "Josué",
+        "chapter": 3,
+        "id": 233,
+        "apiId": "JOS.3"
+      },
+      {
+        "book": "Josué",
+        "chapter": 4,
+        "id": 234,
+        "apiId": "JOS.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-26",
+    "passage": "Josué 5–8",
+    "chapters": [
+      {
+        "book": "Josué",
+        "chapter": 5,
+        "id": 235,
+        "apiId": "JOS.5"
+      },
+      {
+        "book": "Josué",
+        "chapter": 6,
+        "id": 236,
+        "apiId": "JOS.6"
+      },
+      {
+        "book": "Josué",
+        "chapter": 7,
+        "id": 237,
+        "apiId": "JOS.7"
+      },
+      {
+        "book": "Josué",
+        "chapter": 8,
+        "id": 238,
+        "apiId": "JOS.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-29",
+    "passage": "Josué 9–12",
+    "chapters": [
+      {
+        "book": "Josué",
+        "chapter": 9,
+        "id": 239,
+        "apiId": "JOS.9"
+      },
+      {
+        "book": "Josué",
+        "chapter": 10,
+        "id": 240,
+        "apiId": "JOS.10"
+      },
+      {
+        "book": "Josué",
+        "chapter": 11,
+        "id": 241,
+        "apiId": "JOS.11"
+      },
+      {
+        "book": "Josué",
+        "chapter": 12,
+        "id": 242,
+        "apiId": "JOS.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-30",
+    "passage": "Josué 13–16",
+    "chapters": [
+      {
+        "book": "Josué",
+        "chapter": 13,
+        "id": 243,
+        "apiId": "JOS.13"
+      },
+      {
+        "book": "Josué",
+        "chapter": 14,
+        "id": 244,
+        "apiId": "JOS.14"
+      },
+      {
+        "book": "Josué",
+        "chapter": 15,
+        "id": 245,
+        "apiId": "JOS.15"
+      },
+      {
+        "book": "Josué",
+        "chapter": 16,
+        "id": 246,
+        "apiId": "JOS.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-31",
+    "passage": "Josué 17–20",
+    "chapters": [
+      {
+        "book": "Josué",
+        "chapter": 17,
+        "id": 247,
+        "apiId": "JOS.17"
+      },
+      {
+        "book": "Josué",
+        "chapter": 18,
+        "id": 248,
+        "apiId": "JOS.18"
+      },
+      {
+        "book": "Josué",
+        "chapter": 19,
+        "id": 249,
+        "apiId": "JOS.19"
+      },
+      {
+        "book": "Josué",
+        "chapter": 20,
+        "id": 250,
+        "apiId": "JOS.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-01",
+    "passage": "Josué 21–24",
+    "chapters": [
+      {
+        "book": "Josué",
+        "chapter": 21,
+        "id": 251,
+        "apiId": "JOS.21"
+      },
+      {
+        "book": "Josué",
+        "chapter": 22,
+        "id": 252,
+        "apiId": "JOS.22"
+      },
+      {
+        "book": "Josué",
+        "chapter": 23,
+        "id": 253,
+        "apiId": "JOS.23"
+      },
+      {
+        "book": "Josué",
+        "chapter": 24,
+        "id": 254,
+        "apiId": "JOS.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "passage": "Juízes 1–4",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 1,
+        "id": 255,
+        "apiId": "JDG.1"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 2,
+        "id": 256,
+        "apiId": "JDG.2"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 3,
+        "id": 257,
+        "apiId": "JDG.3"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 4,
+        "id": 258,
+        "apiId": "JDG.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-05",
+    "passage": "Juízes 5–8",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 5,
+        "id": 259,
+        "apiId": "JDG.5"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 6,
+        "id": 260,
+        "apiId": "JDG.6"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 7,
+        "id": 261,
+        "apiId": "JDG.7"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 8,
+        "id": 262,
+        "apiId": "JDG.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-06",
+    "passage": "Juízes 9–12",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 9,
+        "id": 263,
+        "apiId": "JDG.9"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 10,
+        "id": 264,
+        "apiId": "JDG.10"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 11,
+        "id": 265,
+        "apiId": "JDG.11"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 12,
+        "id": 266,
+        "apiId": "JDG.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-07",
+    "passage": "Juízes 13–16",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 13,
+        "id": 267,
+        "apiId": "JDG.13"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 14,
+        "id": 268,
+        "apiId": "JDG.14"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 15,
+        "id": 269,
+        "apiId": "JDG.15"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 16,
+        "id": 270,
+        "apiId": "JDG.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-08",
+    "passage": "Juízes 17–20",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 17,
+        "id": 271,
+        "apiId": "JDG.17"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 18,
+        "id": 272,
+        "apiId": "JDG.18"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 19,
+        "id": 273,
+        "apiId": "JDG.19"
+      },
+      {
+        "book": "Juízes",
+        "chapter": 20,
+        "id": 274,
+        "apiId": "JDG.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-09",
+    "passage": "Juízes 21; Rute 1–4",
+    "chapters": [
+      {
+        "book": "Juízes",
+        "chapter": 21,
+        "id": 275,
+        "apiId": "JDG.21"
+      },
+      {
+        "book": "Rute",
+        "chapter": 1,
+        "id": 276,
+        "apiId": "RUT.1"
+      },
+      {
+        "book": "Rute",
+        "chapter": 2,
+        "id": 277,
+        "apiId": "RUT.2"
+      },
+      {
+        "book": "Rute",
+        "chapter": 3,
+        "id": 278,
+        "apiId": "RUT.3"
+      },
+      {
+        "book": "Rute",
+        "chapter": 4,
+        "id": 279,
+        "apiId": "RUT.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-12",
+    "passage": "1 Samuel 1–5",
+    "chapters": [
+      {
+        "book": "1 Samuel",
+        "chapter": 1,
+        "id": 280,
+        "apiId": "1SA.1"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 2,
+        "id": 281,
+        "apiId": "1SA.2"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 3,
+        "id": 282,
+        "apiId": "1SA.3"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 4,
+        "id": 283,
+        "apiId": "1SA.4"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 5,
+        "id": 284,
+        "apiId": "1SA.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-13",
+    "passage": "1 Samuel 6–10",
+    "chapters": [
+      {
+        "book": "1 Samuel",
+        "chapter": 6,
+        "id": 285,
+        "apiId": "1SA.6"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 7,
+        "id": 286,
+        "apiId": "1SA.7"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 8,
+        "id": 287,
+        "apiId": "1SA.8"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 9,
+        "id": 288,
+        "apiId": "1SA.9"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 10,
+        "id": 289,
+        "apiId": "1SA.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-14",
+    "passage": "1 Samuel 11–15",
+    "chapters": [
+      {
+        "book": "1 Samuel",
+        "chapter": 11,
+        "id": 290,
+        "apiId": "1SA.11"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 12,
+        "id": 291,
+        "apiId": "1SA.12"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 13,
+        "id": 292,
+        "apiId": "1SA.13"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 14,
+        "id": 293,
+        "apiId": "1SA.14"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 15,
+        "id": 294,
+        "apiId": "1SA.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-15",
+    "passage": "1 Samuel 16–20",
+    "chapters": [
+      {
+        "book": "1 Samuel",
+        "chapter": 16,
+        "id": 295,
+        "apiId": "1SA.16"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 17,
+        "id": 296,
+        "apiId": "1SA.17"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 18,
+        "id": 297,
+        "apiId": "1SA.18"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 19,
+        "id": 298,
+        "apiId": "1SA.19"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 20,
+        "id": 299,
+        "apiId": "1SA.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-16",
+    "passage": "Salmos 11, 59; 1 Samuel 21–24",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 11,
+        "id": 300,
+        "apiId": "PSA.11"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 59,
+        "id": 301,
+        "apiId": "PSA.59"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 21,
+        "id": 302,
+        "apiId": "1SA.21"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 22,
+        "id": 303,
+        "apiId": "1SA.22"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 23,
+        "id": 304,
+        "apiId": "1SA.23"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 24,
+        "id": 305,
+        "apiId": "1SA.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-19",
+    "passage": "Salmos 91, 7, 27, 31, 34, 52, 56, 120",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 91,
+        "id": 306,
+        "apiId": "PSA.91"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 7,
+        "id": 307,
+        "apiId": "PSA.7"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 27,
+        "id": 308,
+        "apiId": "PSA.27"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 31,
+        "id": 309,
+        "apiId": "PSA.31"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 34,
+        "id": 310,
+        "apiId": "PSA.34"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 52,
+        "id": 311,
+        "apiId": "PSA.52"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 56,
+        "id": 312,
+        "apiId": "PSA.56"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 120,
+        "id": 313,
+        "apiId": "PSA.120"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-20",
+    "passage": "Salmos 140–142; 1 Samuel 25–27; Salmos 17",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 140,
+        "id": 314,
+        "apiId": "PSA.140"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 141,
+        "id": 315,
+        "apiId": "PSA.141"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 142,
+        "id": 316,
+        "apiId": "PSA.142"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 25,
+        "id": 317,
+        "apiId": "1SA.25"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 26,
+        "id": 318,
+        "apiId": "1SA.26"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 27,
+        "id": 319,
+        "apiId": "1SA.27"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 17,
+        "id": 320,
+        "apiId": "PSA.17"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-21",
+    "passage": "Salmos 35, 54, 63; 1 Samuel 28–30",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 35,
+        "id": 321,
+        "apiId": "PSA.35"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 54,
+        "id": 322,
+        "apiId": "PSA.54"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 63,
+        "id": 323,
+        "apiId": "PSA.63"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 28,
+        "id": 324,
+        "apiId": "1SA.28"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 29,
+        "id": 325,
+        "apiId": "1SA.29"
+      },
+      {
+        "book": "1 Samuel",
+        "chapter": 30,
+        "id": 326,
+        "apiId": "1SA.30"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-22",
+    "passage": "1 Samuel 31; Salmos 18, 121, 123–125, 128–130",
+    "chapters": [
+      {
+        "book": "1 Samuel",
+        "chapter": 31,
+        "id": 327,
+        "apiId": "1SA.31"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 18,
+        "id": 328,
+        "apiId": "PSA.18"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 121,
+        "id": 329,
+        "apiId": "PSA.121"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 123,
+        "id": 330,
+        "apiId": "PSA.123"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 124,
+        "id": 331,
+        "apiId": "PSA.124"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 125,
+        "id": 332,
+        "apiId": "PSA.125"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 128,
+        "id": 333,
+        "apiId": "PSA.128"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 129,
+        "id": 334,
+        "apiId": "PSA.129"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 130,
+        "id": 335,
+        "apiId": "PSA.130"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-23",
+    "passage": "2 Samuel 1–4; Salmos 6",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 1,
+        "id": 336,
+        "apiId": "2SA.1"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 2,
+        "id": 337,
+        "apiId": "2SA.2"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 3,
+        "id": 338,
+        "apiId": "2SA.3"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 4,
+        "id": 339,
+        "apiId": "2SA.4"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 6,
+        "id": 340,
+        "apiId": "PSA.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-26",
+    "passage": "Salmos 8–10, 14, 16, 19, 21; 1 Crônicas 1",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 8,
+        "id": 341,
+        "apiId": "PSA.8"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 9,
+        "id": 342,
+        "apiId": "PSA.9"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 10,
+        "id": 343,
+        "apiId": "PSA.10"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 14,
+        "id": 344,
+        "apiId": "PSA.14"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 16,
+        "id": 345,
+        "apiId": "PSA.16"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 19,
+        "id": 346,
+        "apiId": "PSA.19"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 21,
+        "id": 347,
+        "apiId": "PSA.21"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 1,
+        "id": 348,
+        "apiId": "1CH.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-27",
+    "passage": "1 Crônicas 2; Salmos 43–45, 49, 84",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 2,
+        "id": 349,
+        "apiId": "1CH.2"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 43,
+        "id": 350,
+        "apiId": "PSA.43"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 44,
+        "id": 351,
+        "apiId": "PSA.44"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 45,
+        "id": 352,
+        "apiId": "PSA.45"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 49,
+        "id": 353,
+        "apiId": "PSA.49"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 84,
+        "id": 354,
+        "apiId": "PSA.84"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-28",
+    "passage": "Salmos 85, 87; 1 Crônicas 3–5",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 85,
+        "id": 355,
+        "apiId": "PSA.85"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 87,
+        "id": 356,
+        "apiId": "PSA.87"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 3,
+        "id": 357,
+        "apiId": "1CH.3"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 4,
+        "id": 358,
+        "apiId": "1CH.4"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 5,
+        "id": 359,
+        "apiId": "1CH.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-29",
+    "passage": "Salmos 73, 77–78",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 73,
+        "id": 360,
+        "apiId": "PSA.73"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 77,
+        "id": 361,
+        "apiId": "PSA.77"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 78,
+        "id": 362,
+        "apiId": "PSA.78"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-30",
+    "passage": "1 Crônicas 6; Salmos 81, 88, 92–93",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 6,
+        "id": 363,
+        "apiId": "1CH.6"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 81,
+        "id": 364,
+        "apiId": "PSA.81"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 88,
+        "id": 365,
+        "apiId": "PSA.88"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 92,
+        "id": 366,
+        "apiId": "PSA.92"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 93,
+        "id": 367,
+        "apiId": "PSA.93"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-03",
+    "passage": "1 Crônicas 7–10",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 7,
+        "id": 368,
+        "apiId": "1CH.7"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 8,
+        "id": 369,
+        "apiId": "1CH.8"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 9,
+        "id": 370,
+        "apiId": "1CH.9"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 10,
+        "id": 371,
+        "apiId": "1CH.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-04",
+    "passage": "Salmos 102–104; 2 Samuel 5",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 102,
+        "id": 372,
+        "apiId": "PSA.102"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 103,
+        "id": 373,
+        "apiId": "PSA.103"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 104,
+        "id": 374,
+        "apiId": "PSA.104"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 5,
+        "id": 375,
+        "apiId": "2SA.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-05",
+    "passage": "1 Crônicas 11–12; Salmos 133, 106",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 11,
+        "id": 376,
+        "apiId": "1CH.11"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 12,
+        "id": 377,
+        "apiId": "1CH.12"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 133,
+        "id": 378,
+        "apiId": "PSA.133"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 106,
+        "id": 379,
+        "apiId": "PSA.106"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-06",
+    "passage": "Salmos 107; 1 Crônicas 13–14",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 107,
+        "id": 380,
+        "apiId": "PSA.107"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 13,
+        "id": 381,
+        "apiId": "1CH.13"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 14,
+        "id": 382,
+        "apiId": "1CH.14"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "passage": "1 Crônicas 15–16; Salmos 1–2, 15, 22",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 15,
+        "id": 383,
+        "apiId": "1CH.15"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 16,
+        "id": 384,
+        "apiId": "1CH.16"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 1,
+        "id": 385,
+        "apiId": "PSA.1"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 2,
+        "id": 386,
+        "apiId": "PSA.2"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 15,
+        "id": 387,
+        "apiId": "PSA.15"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 22,
+        "id": 388,
+        "apiId": "PSA.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-10",
+    "passage": "Salmos 23–24, 47, 68, 89",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 23,
+        "id": 389,
+        "apiId": "PSA.23"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 24,
+        "id": 390,
+        "apiId": "PSA.24"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 47,
+        "id": 391,
+        "apiId": "PSA.47"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 68,
+        "id": 392,
+        "apiId": "PSA.68"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 89,
+        "id": 393,
+        "apiId": "PSA.89"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-11",
+    "passage": "Salmos 96, 100–101, 105, 132; 2 Samuel 6",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 96,
+        "id": 394,
+        "apiId": "PSA.96"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 100,
+        "id": 395,
+        "apiId": "PSA.100"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 101,
+        "id": 396,
+        "apiId": "PSA.101"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 105,
+        "id": 397,
+        "apiId": "PSA.105"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 132,
+        "id": 398,
+        "apiId": "PSA.132"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 6,
+        "id": 399,
+        "apiId": "2SA.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-12",
+    "passage": "2 Samuel 7; 1 Crônicas 17; Salmos 25, 29, 33",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 7,
+        "id": 400,
+        "apiId": "2SA.7"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 17,
+        "id": 401,
+        "apiId": "1CH.17"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 25,
+        "id": 402,
+        "apiId": "PSA.25"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 29,
+        "id": 403,
+        "apiId": "PSA.29"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 33,
+        "id": 404,
+        "apiId": "PSA.33"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-13",
+    "passage": "Salmos 36, 39; 2 Samuel 8–9; 1 Crônicas 18",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 36,
+        "id": 405,
+        "apiId": "PSA.36"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 39,
+        "id": 406,
+        "apiId": "PSA.39"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 8,
+        "id": 407,
+        "apiId": "2SA.8"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 9,
+        "id": 408,
+        "apiId": "2SA.9"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 18,
+        "id": 409,
+        "apiId": "1CH.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-14",
+    "passage": "Salmos 50, 53, 60, 75; 2 Samuel 10; 1 Crônicas 19",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 50,
+        "id": 410,
+        "apiId": "PSA.50"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 53,
+        "id": 411,
+        "apiId": "PSA.53"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 60,
+        "id": 412,
+        "apiId": "PSA.60"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 75,
+        "id": 413,
+        "apiId": "PSA.75"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 10,
+        "id": 414,
+        "apiId": "2SA.10"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 19,
+        "id": 415,
+        "apiId": "1CH.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-17",
+    "passage": "Salmos 20, 65–67, 69–70; 2 Samuel 11",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 20,
+        "id": 416,
+        "apiId": "PSA.20"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 65,
+        "id": 417,
+        "apiId": "PSA.65"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 66,
+        "id": 418,
+        "apiId": "PSA.66"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 67,
+        "id": 419,
+        "apiId": "PSA.67"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 69,
+        "id": 420,
+        "apiId": "PSA.69"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 70,
+        "id": 421,
+        "apiId": "PSA.70"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 11,
+        "id": 422,
+        "apiId": "2SA.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-18",
+    "passage": "2 Samuel 12; 1 Crônicas 20; Salmos 32, 51, 86, 122",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 12,
+        "id": 423,
+        "apiId": "2SA.12"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 20,
+        "id": 424,
+        "apiId": "1CH.20"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 32,
+        "id": 425,
+        "apiId": "PSA.32"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 51,
+        "id": 426,
+        "apiId": "PSA.51"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 86,
+        "id": 427,
+        "apiId": "PSA.86"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 122,
+        "id": 428,
+        "apiId": "PSA.122"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-19",
+    "passage": "2 Samuel 13–15; Salmos 3–4, 12–13",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 13,
+        "id": 429,
+        "apiId": "2SA.13"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 14,
+        "id": 430,
+        "apiId": "2SA.14"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 15,
+        "id": 431,
+        "apiId": "2SA.15"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 3,
+        "id": 432,
+        "apiId": "PSA.3"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 4,
+        "id": 433,
+        "apiId": "PSA.4"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 12,
+        "id": 434,
+        "apiId": "PSA.12"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 13,
+        "id": 435,
+        "apiId": "PSA.13"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-20",
+    "passage": "Salmos 28, 55; 2 Samuel 16–18",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 28,
+        "id": 436,
+        "apiId": "PSA.28"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 55,
+        "id": 437,
+        "apiId": "PSA.55"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 16,
+        "id": 438,
+        "apiId": "2SA.16"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 17,
+        "id": 439,
+        "apiId": "2SA.17"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 18,
+        "id": 440,
+        "apiId": "2SA.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-21",
+    "passage": "Salmos 26, 40, 58, 61–62, 64; 2 Samuel 19–20",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 26,
+        "id": 441,
+        "apiId": "PSA.26"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 40,
+        "id": 442,
+        "apiId": "PSA.40"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 58,
+        "id": 443,
+        "apiId": "PSA.58"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 61,
+        "id": 444,
+        "apiId": "PSA.61"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 62,
+        "id": 445,
+        "apiId": "PSA.62"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 64,
+        "id": 446,
+        "apiId": "PSA.64"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 19,
+        "id": 447,
+        "apiId": "2SA.19"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 20,
+        "id": 448,
+        "apiId": "2SA.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-24",
+    "passage": "2 Samuel 21; Salmos 5, 38, 41–42; 2 Samuel 22",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 21,
+        "id": 449,
+        "apiId": "2SA.21"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 5,
+        "id": 450,
+        "apiId": "PSA.5"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 38,
+        "id": 451,
+        "apiId": "PSA.38"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 41,
+        "id": 452,
+        "apiId": "PSA.41"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 42,
+        "id": 453,
+        "apiId": "PSA.42"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 22,
+        "id": 454,
+        "apiId": "2SA.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-25",
+    "passage": "2 Samuel 23; Salmos 57, 95, 97–99; 2 Samuel 24",
+    "chapters": [
+      {
+        "book": "2 Samuel",
+        "chapter": 23,
+        "id": 455,
+        "apiId": "2SA.23"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 57,
+        "id": 456,
+        "apiId": "PSA.57"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 95,
+        "id": 457,
+        "apiId": "PSA.95"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 97,
+        "id": 458,
+        "apiId": "PSA.97"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 98,
+        "id": 459,
+        "apiId": "PSA.98"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 99,
+        "id": 460,
+        "apiId": "PSA.99"
+      },
+      {
+        "book": "2 Samuel",
+        "chapter": 24,
+        "id": 461,
+        "apiId": "2SA.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-26",
+    "passage": "1 Crônicas 21–22; Salmos 30, 108–109",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 21,
+        "id": 462,
+        "apiId": "1CH.21"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 22,
+        "id": 463,
+        "apiId": "1CH.22"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 30,
+        "id": 464,
+        "apiId": "PSA.30"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 108,
+        "id": 465,
+        "apiId": "PSA.108"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 109,
+        "id": 466,
+        "apiId": "PSA.109"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-27",
+    "passage": "Salmos 110; 1 Crônicas 23–25",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 110,
+        "id": 467,
+        "apiId": "PSA.110"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 23,
+        "id": 468,
+        "apiId": "1CH.23"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 24,
+        "id": 469,
+        "apiId": "1CH.24"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 25,
+        "id": 470,
+        "apiId": "1CH.25"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-28",
+    "passage": "Salmos 131, 138–139, 143–145; 1 Crônicas 26",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 131,
+        "id": 471,
+        "apiId": "PSA.131"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 138,
+        "id": 472,
+        "apiId": "PSA.138"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 139,
+        "id": 473,
+        "apiId": "PSA.139"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 143,
+        "id": 474,
+        "apiId": "PSA.143"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 144,
+        "id": 475,
+        "apiId": "PSA.144"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 145,
+        "id": 476,
+        "apiId": "PSA.145"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 26,
+        "id": 477,
+        "apiId": "1CH.26"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-31",
+    "passage": "1 Crônicas 27–29; Salmos 127, 111–112",
+    "chapters": [
+      {
+        "book": "1 Crônicas",
+        "chapter": 27,
+        "id": 478,
+        "apiId": "1CH.27"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 28,
+        "id": 479,
+        "apiId": "1CH.28"
+      },
+      {
+        "book": "1 Crônicas",
+        "chapter": 29,
+        "id": 480,
+        "apiId": "1CH.29"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 127,
+        "id": 481,
+        "apiId": "PSA.127"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 111,
+        "id": 482,
+        "apiId": "PSA.111"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 112,
+        "id": 483,
+        "apiId": "PSA.112"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-01",
+    "passage": "Salmos 113–118; 1 Reis 1",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 113,
+        "id": 484,
+        "apiId": "PSA.113"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 114,
+        "id": 485,
+        "apiId": "PSA.114"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 115,
+        "id": 486,
+        "apiId": "PSA.115"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 116,
+        "id": 487,
+        "apiId": "PSA.116"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 117,
+        "id": 488,
+        "apiId": "PSA.117"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 118,
+        "id": 489,
+        "apiId": "PSA.118"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 1,
+        "id": 490,
+        "apiId": "1KI.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-02",
+    "passage": "1 Reis 2; Salmos 37, 71, 94",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 2,
+        "id": 491,
+        "apiId": "1KI.2"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 37,
+        "id": 492,
+        "apiId": "PSA.37"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 71,
+        "id": 493,
+        "apiId": "PSA.71"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 94,
+        "id": 494,
+        "apiId": "PSA.94"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-03",
+    "passage": "Salmos 119",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 119,
+        "id": 495,
+        "apiId": "PSA.119"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-04",
+    "passage": "1 Reis 3–4; 2 Crônicas 1; Salmos 72",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 3,
+        "id": 496,
+        "apiId": "1KI.3"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 4,
+        "id": 497,
+        "apiId": "1KI.4"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 1,
+        "id": 498,
+        "apiId": "2CH.1"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 72,
+        "id": 499,
+        "apiId": "PSA.72"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-07",
+    "passage": "Cântico dos Cânticos 1–8",
+    "chapters": [
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 1,
+        "id": 500,
+        "apiId": "SNG.1"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 2,
+        "id": 501,
+        "apiId": "SNG.2"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 3,
+        "id": 502,
+        "apiId": "SNG.3"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 4,
+        "id": 503,
+        "apiId": "SNG.4"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 5,
+        "id": 504,
+        "apiId": "SNG.5"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 6,
+        "id": 505,
+        "apiId": "SNG.6"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 7,
+        "id": 506,
+        "apiId": "SNG.7"
+      },
+      {
+        "book": "Cântico dos Cânticos",
+        "chapter": 8,
+        "id": 507,
+        "apiId": "SNG.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-08",
+    "passage": "Provérbios 1–4",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 1,
+        "id": 508,
+        "apiId": "PRO.1"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 2,
+        "id": 509,
+        "apiId": "PRO.2"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 3,
+        "id": 510,
+        "apiId": "PRO.3"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 4,
+        "id": 511,
+        "apiId": "PRO.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-09",
+    "passage": "Provérbios 5–8",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 5,
+        "id": 512,
+        "apiId": "PRO.5"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 6,
+        "id": 513,
+        "apiId": "PRO.6"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 7,
+        "id": 514,
+        "apiId": "PRO.7"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 8,
+        "id": 515,
+        "apiId": "PRO.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-10",
+    "passage": "Provérbios 9–12",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 9,
+        "id": 516,
+        "apiId": "PRO.9"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 10,
+        "id": 517,
+        "apiId": "PRO.10"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 11,
+        "id": 518,
+        "apiId": "PRO.11"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 12,
+        "id": 519,
+        "apiId": "PRO.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-11",
+    "passage": "Provérbios 13–16",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 13,
+        "id": 520,
+        "apiId": "PRO.13"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 14,
+        "id": 521,
+        "apiId": "PRO.14"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 15,
+        "id": 522,
+        "apiId": "PRO.15"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 16,
+        "id": 523,
+        "apiId": "PRO.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-14",
+    "passage": "Provérbios 17–20",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 17,
+        "id": 524,
+        "apiId": "PRO.17"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 18,
+        "id": 525,
+        "apiId": "PRO.18"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 19,
+        "id": 526,
+        "apiId": "PRO.19"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 20,
+        "id": 527,
+        "apiId": "PRO.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-15",
+    "passage": "Provérbios 21–24",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 21,
+        "id": 528,
+        "apiId": "PRO.21"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 22,
+        "id": 529,
+        "apiId": "PRO.22"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 23,
+        "id": 530,
+        "apiId": "PRO.23"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 24,
+        "id": 531,
+        "apiId": "PRO.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-16",
+    "passage": "1 Reis 5–6; 2 Crônicas 2–3",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 5,
+        "id": 532,
+        "apiId": "1KI.5"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 6,
+        "id": 533,
+        "apiId": "1KI.6"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 2,
+        "id": 534,
+        "apiId": "2CH.2"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 3,
+        "id": 535,
+        "apiId": "2CH.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-17",
+    "passage": "1 Reis 7; 2 Crônicas 4; 1 Reis 8",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 7,
+        "id": 536,
+        "apiId": "1KI.7"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 4,
+        "id": 537,
+        "apiId": "2CH.4"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 8,
+        "id": 538,
+        "apiId": "1KI.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-18",
+    "passage": "2 Crônicas 5–7; Salmos 136, 134, 146–147",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 5,
+        "id": 539,
+        "apiId": "2CH.5"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 6,
+        "id": 540,
+        "apiId": "2CH.6"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 7,
+        "id": 541,
+        "apiId": "2CH.7"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 136,
+        "id": 542,
+        "apiId": "PSA.136"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 134,
+        "id": 543,
+        "apiId": "PSA.134"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 146,
+        "id": 544,
+        "apiId": "PSA.146"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 147,
+        "id": 545,
+        "apiId": "PSA.147"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-21",
+    "passage": "Salmos 148–150; 1 Reis 9; 2 Crônicas 8; Provérbios 25",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 148,
+        "id": 546,
+        "apiId": "PSA.148"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 149,
+        "id": 547,
+        "apiId": "PSA.149"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 150,
+        "id": 548,
+        "apiId": "PSA.150"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 9,
+        "id": 549,
+        "apiId": "1KI.9"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 8,
+        "id": 550,
+        "apiId": "2CH.8"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 25,
+        "id": 551,
+        "apiId": "PRO.25"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-22",
+    "passage": "Provérbios 26–29",
+    "chapters": [
+      {
+        "book": "Provérbios",
+        "chapter": 26,
+        "id": 552,
+        "apiId": "PRO.26"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 27,
+        "id": 553,
+        "apiId": "PRO.27"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 28,
+        "id": 554,
+        "apiId": "PRO.28"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 29,
+        "id": 555,
+        "apiId": "PRO.29"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-23",
+    "passage": "Eclesiastes 1–7",
+    "chapters": [
+      {
+        "book": "Eclesiastes",
+        "chapter": 1,
+        "id": 556,
+        "apiId": "ECC.1"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 2,
+        "id": 557,
+        "apiId": "ECC.2"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 3,
+        "id": 558,
+        "apiId": "ECC.3"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 4,
+        "id": 559,
+        "apiId": "ECC.4"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 5,
+        "id": 560,
+        "apiId": "ECC.5"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 6,
+        "id": 561,
+        "apiId": "ECC.6"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 7,
+        "id": 562,
+        "apiId": "ECC.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-24",
+    "passage": "Eclesiastes 8–12; 1 Reis 10",
+    "chapters": [
+      {
+        "book": "Eclesiastes",
+        "chapter": 8,
+        "id": 563,
+        "apiId": "ECC.8"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 9,
+        "id": 564,
+        "apiId": "ECC.9"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 10,
+        "id": 565,
+        "apiId": "ECC.10"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 11,
+        "id": 566,
+        "apiId": "ECC.11"
+      },
+      {
+        "book": "Eclesiastes",
+        "chapter": 12,
+        "id": 567,
+        "apiId": "ECC.12"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 10,
+        "id": 568,
+        "apiId": "1KI.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-25",
+    "passage": "1 Reis 11; 2 Crônicas 9; Provérbios 30–31",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 11,
+        "id": 569,
+        "apiId": "1KI.11"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 9,
+        "id": 570,
+        "apiId": "2CH.9"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 30,
+        "id": 571,
+        "apiId": "PRO.30"
+      },
+      {
+        "book": "Provérbios",
+        "chapter": 31,
+        "id": 572,
+        "apiId": "PRO.31"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-28",
+    "passage": "1 Reis 12–14",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 12,
+        "id": 573,
+        "apiId": "1KI.12"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 13,
+        "id": 574,
+        "apiId": "1KI.13"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 14,
+        "id": 575,
+        "apiId": "1KI.14"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-29",
+    "passage": "2 Crônicas 10–12; 1 Reis 15; 2 Crônicas 13",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 10,
+        "id": 576,
+        "apiId": "2CH.10"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 11,
+        "id": 577,
+        "apiId": "2CH.11"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 12,
+        "id": 578,
+        "apiId": "2CH.12"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 15,
+        "id": 579,
+        "apiId": "1KI.15"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 13,
+        "id": 580,
+        "apiId": "2CH.13"
+      }
+    ]
+  },
+  {
+    "date": "2027-06-30",
+    "passage": "2 Crônicas 14–16; 1 Reis 16; 2 Crônicas 17",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 14,
+        "id": 581,
+        "apiId": "2CH.14"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 15,
+        "id": 582,
+        "apiId": "2CH.15"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 16,
+        "id": 583,
+        "apiId": "2CH.16"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 16,
+        "id": 584,
+        "apiId": "1KI.16"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 17,
+        "id": 585,
+        "apiId": "2CH.17"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-01",
+    "passage": "1 Reis 17–19",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 17,
+        "id": 586,
+        "apiId": "1KI.17"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 18,
+        "id": 587,
+        "apiId": "1KI.18"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 19,
+        "id": 588,
+        "apiId": "1KI.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-02",
+    "passage": "1 Reis 20–22",
+    "chapters": [
+      {
+        "book": "1 Reis",
+        "chapter": 20,
+        "id": 589,
+        "apiId": "1KI.20"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 21,
+        "id": 590,
+        "apiId": "1KI.21"
+      },
+      {
+        "book": "1 Reis",
+        "chapter": 22,
+        "id": 591,
+        "apiId": "1KI.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-05",
+    "passage": "2 Crônicas 18–22",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 18,
+        "id": 592,
+        "apiId": "2CH.18"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 19,
+        "id": 593,
+        "apiId": "2CH.19"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 20,
+        "id": 594,
+        "apiId": "2CH.20"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 21,
+        "id": 595,
+        "apiId": "2CH.21"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 22,
+        "id": 596,
+        "apiId": "2CH.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-06",
+    "passage": "2 Crônicas 23; Obadias 1; Salmos 82–83; 2 Reis 1–2",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 23,
+        "id": 597,
+        "apiId": "2CH.23"
+      },
+      {
+        "book": "Obadias",
+        "chapter": 1,
+        "id": 598,
+        "apiId": "OBA.1"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 82,
+        "id": 599,
+        "apiId": "PSA.82"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 83,
+        "id": 600,
+        "apiId": "PSA.83"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 1,
+        "id": 601,
+        "apiId": "2KI.1"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 2,
+        "id": 602,
+        "apiId": "2KI.2"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-07",
+    "passage": "2 Reis 3–6",
+    "chapters": [
+      {
+        "book": "2 Reis",
+        "chapter": 3,
+        "id": 603,
+        "apiId": "2KI.3"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 4,
+        "id": 604,
+        "apiId": "2KI.4"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 5,
+        "id": 605,
+        "apiId": "2KI.5"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 6,
+        "id": 606,
+        "apiId": "2KI.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-08",
+    "passage": "2 Reis 7–10",
+    "chapters": [
+      {
+        "book": "2 Reis",
+        "chapter": 7,
+        "id": 607,
+        "apiId": "2KI.7"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 8,
+        "id": 608,
+        "apiId": "2KI.8"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 9,
+        "id": 609,
+        "apiId": "2KI.9"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 10,
+        "id": 610,
+        "apiId": "2KI.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-09",
+    "passage": "2 Reis 11–13; 2 Crônicas 24",
+    "chapters": [
+      {
+        "book": "2 Reis",
+        "chapter": 11,
+        "id": 611,
+        "apiId": "2KI.11"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 12,
+        "id": 612,
+        "apiId": "2KI.12"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 13,
+        "id": 613,
+        "apiId": "2KI.13"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 24,
+        "id": 614,
+        "apiId": "2CH.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-12",
+    "passage": "2 Reis 14; 2 Crônicas 25; Jonas 1–4; 2 Reis 15",
+    "chapters": [
+      {
+        "book": "2 Reis",
+        "chapter": 14,
+        "id": 615,
+        "apiId": "2KI.14"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 25,
+        "id": 616,
+        "apiId": "2CH.25"
+      },
+      {
+        "book": "Jonas",
+        "chapter": 1,
+        "id": 617,
+        "apiId": "JON.1"
+      },
+      {
+        "book": "Jonas",
+        "chapter": 2,
+        "id": 618,
+        "apiId": "JON.2"
+      },
+      {
+        "book": "Jonas",
+        "chapter": 3,
+        "id": 619,
+        "apiId": "JON.3"
+      },
+      {
+        "book": "Jonas",
+        "chapter": 4,
+        "id": 620,
+        "apiId": "JON.4"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 15,
+        "id": 621,
+        "apiId": "2KI.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-13",
+    "passage": "2 Crônicas 26; Isaías 1–5",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 26,
+        "id": 622,
+        "apiId": "2CH.26"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 1,
+        "id": 623,
+        "apiId": "ISA.1"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 2,
+        "id": 624,
+        "apiId": "ISA.2"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 3,
+        "id": 625,
+        "apiId": "ISA.3"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 4,
+        "id": 626,
+        "apiId": "ISA.4"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 5,
+        "id": 627,
+        "apiId": "ISA.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-14",
+    "passage": "Isaías 6–8; Amós 1–4",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 6,
+        "id": 628,
+        "apiId": "ISA.6"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 7,
+        "id": 629,
+        "apiId": "ISA.7"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 8,
+        "id": 630,
+        "apiId": "ISA.8"
+      },
+      {
+        "book": "Amós",
+        "chapter": 1,
+        "id": 631,
+        "apiId": "AMO.1"
+      },
+      {
+        "book": "Amós",
+        "chapter": 2,
+        "id": 632,
+        "apiId": "AMO.2"
+      },
+      {
+        "book": "Amós",
+        "chapter": 3,
+        "id": 633,
+        "apiId": "AMO.3"
+      },
+      {
+        "book": "Amós",
+        "chapter": 4,
+        "id": 634,
+        "apiId": "AMO.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-15",
+    "passage": "Amós 5–9; 2 Crônicas 27; Isaías 9",
+    "chapters": [
+      {
+        "book": "Amós",
+        "chapter": 5,
+        "id": 635,
+        "apiId": "AMO.5"
+      },
+      {
+        "book": "Amós",
+        "chapter": 6,
+        "id": 636,
+        "apiId": "AMO.6"
+      },
+      {
+        "book": "Amós",
+        "chapter": 7,
+        "id": 637,
+        "apiId": "AMO.7"
+      },
+      {
+        "book": "Amós",
+        "chapter": 8,
+        "id": 638,
+        "apiId": "AMO.8"
+      },
+      {
+        "book": "Amós",
+        "chapter": 9,
+        "id": 639,
+        "apiId": "AMO.9"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 27,
+        "id": 640,
+        "apiId": "2CH.27"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 9,
+        "id": 641,
+        "apiId": "ISA.9"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-16",
+    "passage": "Isaías 10–12; Miqueias 1–4",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 10,
+        "id": 642,
+        "apiId": "ISA.10"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 11,
+        "id": 643,
+        "apiId": "ISA.11"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 12,
+        "id": 644,
+        "apiId": "ISA.12"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 1,
+        "id": 645,
+        "apiId": "MIC.1"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 2,
+        "id": 646,
+        "apiId": "MIC.2"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 3,
+        "id": 647,
+        "apiId": "MIC.3"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 4,
+        "id": 648,
+        "apiId": "MIC.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-19",
+    "passage": "Miqueias 5–7; 2 Crônicas 28; 2 Reis 16–17",
+    "chapters": [
+      {
+        "book": "Miqueias",
+        "chapter": 5,
+        "id": 649,
+        "apiId": "MIC.5"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 6,
+        "id": 650,
+        "apiId": "MIC.6"
+      },
+      {
+        "book": "Miqueias",
+        "chapter": 7,
+        "id": 651,
+        "apiId": "MIC.7"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 28,
+        "id": 652,
+        "apiId": "2CH.28"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 16,
+        "id": 653,
+        "apiId": "2KI.16"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 17,
+        "id": 654,
+        "apiId": "2KI.17"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-20",
+    "passage": "Isaías 13–18",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 13,
+        "id": 655,
+        "apiId": "ISA.13"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 14,
+        "id": 656,
+        "apiId": "ISA.14"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 15,
+        "id": 657,
+        "apiId": "ISA.15"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 16,
+        "id": 658,
+        "apiId": "ISA.16"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 17,
+        "id": 659,
+        "apiId": "ISA.17"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 18,
+        "id": 660,
+        "apiId": "ISA.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-21",
+    "passage": "Isaías 19–24",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 19,
+        "id": 661,
+        "apiId": "ISA.19"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 20,
+        "id": 662,
+        "apiId": "ISA.20"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 21,
+        "id": 663,
+        "apiId": "ISA.21"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 22,
+        "id": 664,
+        "apiId": "ISA.22"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 23,
+        "id": 665,
+        "apiId": "ISA.23"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 24,
+        "id": 666,
+        "apiId": "ISA.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-22",
+    "passage": "Isaías 25–27; 2 Reis 18; 2 Crônicas 29–30",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 25,
+        "id": 667,
+        "apiId": "ISA.25"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 26,
+        "id": 668,
+        "apiId": "ISA.26"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 27,
+        "id": 669,
+        "apiId": "ISA.27"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 18,
+        "id": 670,
+        "apiId": "2KI.18"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 29,
+        "id": 671,
+        "apiId": "2CH.29"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 30,
+        "id": 672,
+        "apiId": "2CH.30"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-23",
+    "passage": "2 Crônicas 31; Salmos 48; Oseias 1–6",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 31,
+        "id": 673,
+        "apiId": "2CH.31"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 48,
+        "id": 674,
+        "apiId": "PSA.48"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 1,
+        "id": 675,
+        "apiId": "HOS.1"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 2,
+        "id": 676,
+        "apiId": "HOS.2"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 3,
+        "id": 677,
+        "apiId": "HOS.3"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 4,
+        "id": 678,
+        "apiId": "HOS.4"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 5,
+        "id": 679,
+        "apiId": "HOS.5"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 6,
+        "id": 680,
+        "apiId": "HOS.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-26",
+    "passage": "Oseias 7–14",
+    "chapters": [
+      {
+        "book": "Oseias",
+        "chapter": 7,
+        "id": 681,
+        "apiId": "HOS.7"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 8,
+        "id": 682,
+        "apiId": "HOS.8"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 9,
+        "id": 683,
+        "apiId": "HOS.9"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 10,
+        "id": 684,
+        "apiId": "HOS.10"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 11,
+        "id": 685,
+        "apiId": "HOS.11"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 12,
+        "id": 686,
+        "apiId": "HOS.12"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 13,
+        "id": 687,
+        "apiId": "HOS.13"
+      },
+      {
+        "book": "Oseias",
+        "chapter": 14,
+        "id": 688,
+        "apiId": "HOS.14"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-27",
+    "passage": "Isaías 28–33",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 28,
+        "id": 689,
+        "apiId": "ISA.28"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 29,
+        "id": 690,
+        "apiId": "ISA.29"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 30,
+        "id": 691,
+        "apiId": "ISA.30"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 31,
+        "id": 692,
+        "apiId": "ISA.31"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 32,
+        "id": 693,
+        "apiId": "ISA.32"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 33,
+        "id": 694,
+        "apiId": "ISA.33"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-28",
+    "passage": "Isaías 34–39",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 34,
+        "id": 695,
+        "apiId": "ISA.34"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 35,
+        "id": 696,
+        "apiId": "ISA.35"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 36,
+        "id": 697,
+        "apiId": "ISA.36"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 37,
+        "id": 698,
+        "apiId": "ISA.37"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 38,
+        "id": 699,
+        "apiId": "ISA.38"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 39,
+        "id": 700,
+        "apiId": "ISA.39"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-29",
+    "passage": "Salmos 76; Isaías 40–45",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 76,
+        "id": 701,
+        "apiId": "PSA.76"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 40,
+        "id": 702,
+        "apiId": "ISA.40"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 41,
+        "id": 703,
+        "apiId": "ISA.41"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 42,
+        "id": 704,
+        "apiId": "ISA.42"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 43,
+        "id": 705,
+        "apiId": "ISA.43"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 44,
+        "id": 706,
+        "apiId": "ISA.44"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 45,
+        "id": 707,
+        "apiId": "ISA.45"
+      }
+    ]
+  },
+  {
+    "date": "2027-07-30",
+    "passage": "Isaías 46–48; 2 Reis 19; Salmos 46, 80",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 46,
+        "id": 708,
+        "apiId": "ISA.46"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 47,
+        "id": 709,
+        "apiId": "ISA.47"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 48,
+        "id": 710,
+        "apiId": "ISA.48"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 19,
+        "id": 711,
+        "apiId": "2KI.19"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 46,
+        "id": 712,
+        "apiId": "PSA.46"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 80,
+        "id": 713,
+        "apiId": "PSA.80"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-02",
+    "passage": "Salmos 135; Isaías 49–53",
+    "chapters": [
+      {
+        "book": "Salmos",
+        "chapter": 135,
+        "id": 714,
+        "apiId": "PSA.135"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 49,
+        "id": 715,
+        "apiId": "ISA.49"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 50,
+        "id": 716,
+        "apiId": "ISA.50"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 51,
+        "id": 717,
+        "apiId": "ISA.51"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 52,
+        "id": 718,
+        "apiId": "ISA.52"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 53,
+        "id": 719,
+        "apiId": "ISA.53"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-03",
+    "passage": "Isaías 54–59",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 54,
+        "id": 720,
+        "apiId": "ISA.54"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 55,
+        "id": 721,
+        "apiId": "ISA.55"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 56,
+        "id": 722,
+        "apiId": "ISA.56"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 57,
+        "id": 723,
+        "apiId": "ISA.57"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 58,
+        "id": 724,
+        "apiId": "ISA.58"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 59,
+        "id": 725,
+        "apiId": "ISA.59"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-04",
+    "passage": "Isaías 60–65",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 60,
+        "id": 726,
+        "apiId": "ISA.60"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 61,
+        "id": 727,
+        "apiId": "ISA.61"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 62,
+        "id": 728,
+        "apiId": "ISA.62"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 63,
+        "id": 729,
+        "apiId": "ISA.63"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 64,
+        "id": 730,
+        "apiId": "ISA.64"
+      },
+      {
+        "book": "Isaías",
+        "chapter": 65,
+        "id": 731,
+        "apiId": "ISA.65"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-05",
+    "passage": "Isaías 66; 2 Reis 20–21; 2 Crônicas 32–33",
+    "chapters": [
+      {
+        "book": "Isaías",
+        "chapter": 66,
+        "id": 732,
+        "apiId": "ISA.66"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 20,
+        "id": 733,
+        "apiId": "2KI.20"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 21,
+        "id": 734,
+        "apiId": "2KI.21"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 32,
+        "id": 735,
+        "apiId": "2CH.32"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 33,
+        "id": 736,
+        "apiId": "2CH.33"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-06",
+    "passage": "Naum 1–3; 2 Reis 22–23; 2 Crônicas 34",
+    "chapters": [
+      {
+        "book": "Naum",
+        "chapter": 1,
+        "id": 737,
+        "apiId": "NAM.1"
+      },
+      {
+        "book": "Naum",
+        "chapter": 2,
+        "id": 738,
+        "apiId": "NAM.2"
+      },
+      {
+        "book": "Naum",
+        "chapter": 3,
+        "id": 739,
+        "apiId": "NAM.3"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 22,
+        "id": 740,
+        "apiId": "2KI.22"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 23,
+        "id": 741,
+        "apiId": "2KI.23"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 34,
+        "id": 742,
+        "apiId": "2CH.34"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-09",
+    "passage": "2 Crônicas 35; Sofonias 1–3; Jeremias 1–2",
+    "chapters": [
+      {
+        "book": "2 Crônicas",
+        "chapter": 35,
+        "id": 743,
+        "apiId": "2CH.35"
+      },
+      {
+        "book": "Sofonias",
+        "chapter": 1,
+        "id": 744,
+        "apiId": "ZEP.1"
+      },
+      {
+        "book": "Sofonias",
+        "chapter": 2,
+        "id": 745,
+        "apiId": "ZEP.2"
+      },
+      {
+        "book": "Sofonias",
+        "chapter": 3,
+        "id": 746,
+        "apiId": "ZEP.3"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 1,
+        "id": 747,
+        "apiId": "JER.1"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 2,
+        "id": 748,
+        "apiId": "JER.2"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-10",
+    "passage": "Jeremias 3–7",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 3,
+        "id": 749,
+        "apiId": "JER.3"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 4,
+        "id": 750,
+        "apiId": "JER.4"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 5,
+        "id": 751,
+        "apiId": "JER.5"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 6,
+        "id": 752,
+        "apiId": "JER.6"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 7,
+        "id": 753,
+        "apiId": "JER.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-11",
+    "passage": "Jeremias 8–12",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 8,
+        "id": 754,
+        "apiId": "JER.8"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 9,
+        "id": 755,
+        "apiId": "JER.9"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 10,
+        "id": 756,
+        "apiId": "JER.10"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 11,
+        "id": 757,
+        "apiId": "JER.11"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 12,
+        "id": 758,
+        "apiId": "JER.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-12",
+    "passage": "Jeremias 13–17",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 13,
+        "id": 759,
+        "apiId": "JER.13"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 14,
+        "id": 760,
+        "apiId": "JER.14"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 15,
+        "id": 761,
+        "apiId": "JER.15"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 16,
+        "id": 762,
+        "apiId": "JER.16"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 17,
+        "id": 763,
+        "apiId": "JER.17"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-13",
+    "passage": "Jeremias 18–22",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 18,
+        "id": 764,
+        "apiId": "JER.18"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 19,
+        "id": 765,
+        "apiId": "JER.19"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 20,
+        "id": 766,
+        "apiId": "JER.20"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 21,
+        "id": 767,
+        "apiId": "JER.21"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 22,
+        "id": 768,
+        "apiId": "JER.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-16",
+    "passage": "Jeremias 23–27",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 23,
+        "id": 769,
+        "apiId": "JER.23"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 24,
+        "id": 770,
+        "apiId": "JER.24"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 25,
+        "id": 771,
+        "apiId": "JER.25"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 26,
+        "id": 772,
+        "apiId": "JER.26"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 27,
+        "id": 773,
+        "apiId": "JER.27"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-17",
+    "passage": "Jeremias 28–32",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 28,
+        "id": 774,
+        "apiId": "JER.28"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 29,
+        "id": 775,
+        "apiId": "JER.29"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 30,
+        "id": 776,
+        "apiId": "JER.30"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 31,
+        "id": 777,
+        "apiId": "JER.31"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 32,
+        "id": 778,
+        "apiId": "JER.32"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-18",
+    "passage": "Jeremias 33–37",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 33,
+        "id": 779,
+        "apiId": "JER.33"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 34,
+        "id": 780,
+        "apiId": "JER.34"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 35,
+        "id": 781,
+        "apiId": "JER.35"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 36,
+        "id": 782,
+        "apiId": "JER.36"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 37,
+        "id": 783,
+        "apiId": "JER.37"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-19",
+    "passage": "Jeremias 38–40; Salmos 74, 79",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 38,
+        "id": 784,
+        "apiId": "JER.38"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 39,
+        "id": 785,
+        "apiId": "JER.39"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 40,
+        "id": 786,
+        "apiId": "JER.40"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 74,
+        "id": 787,
+        "apiId": "PSA.74"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 79,
+        "id": 788,
+        "apiId": "PSA.79"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-20",
+    "passage": "2 Reis 24–25; 2 Crônicas 36; Habacuque 1–2",
+    "chapters": [
+      {
+        "book": "2 Reis",
+        "chapter": 24,
+        "id": 789,
+        "apiId": "2KI.24"
+      },
+      {
+        "book": "2 Reis",
+        "chapter": 25,
+        "id": 790,
+        "apiId": "2KI.25"
+      },
+      {
+        "book": "2 Crônicas",
+        "chapter": 36,
+        "id": 791,
+        "apiId": "2CH.36"
+      },
+      {
+        "book": "Habacuque",
+        "chapter": 1,
+        "id": 792,
+        "apiId": "HAB.1"
+      },
+      {
+        "book": "Habacuque",
+        "chapter": 2,
+        "id": 793,
+        "apiId": "HAB.2"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-23",
+    "passage": "Habacuque 3; Jeremias 41–44",
+    "chapters": [
+      {
+        "book": "Habacuque",
+        "chapter": 3,
+        "id": 794,
+        "apiId": "HAB.3"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 41,
+        "id": 795,
+        "apiId": "JER.41"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 42,
+        "id": 796,
+        "apiId": "JER.42"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 43,
+        "id": 797,
+        "apiId": "JER.43"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 44,
+        "id": 798,
+        "apiId": "JER.44"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-24",
+    "passage": "Jeremias 45–49",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 45,
+        "id": 799,
+        "apiId": "JER.45"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 46,
+        "id": 800,
+        "apiId": "JER.46"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 47,
+        "id": 801,
+        "apiId": "JER.47"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 48,
+        "id": 802,
+        "apiId": "JER.48"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 49,
+        "id": 803,
+        "apiId": "JER.49"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-25",
+    "passage": "Jeremias 50–52",
+    "chapters": [
+      {
+        "book": "Jeremias",
+        "chapter": 50,
+        "id": 804,
+        "apiId": "JER.50"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 51,
+        "id": 805,
+        "apiId": "JER.51"
+      },
+      {
+        "book": "Jeremias",
+        "chapter": 52,
+        "id": 806,
+        "apiId": "JER.52"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-26",
+    "passage": "Lamentações 1–4",
+    "chapters": [
+      {
+        "book": "Lamentações",
+        "chapter": 1,
+        "id": 807,
+        "apiId": "LAM.1"
+      },
+      {
+        "book": "Lamentações",
+        "chapter": 2,
+        "id": 808,
+        "apiId": "LAM.2"
+      },
+      {
+        "book": "Lamentações",
+        "chapter": 3,
+        "id": 809,
+        "apiId": "LAM.3"
+      },
+      {
+        "book": "Lamentações",
+        "chapter": 4,
+        "id": 810,
+        "apiId": "LAM.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-27",
+    "passage": "Lamentações 5; Ezequiel 1–3",
+    "chapters": [
+      {
+        "book": "Lamentações",
+        "chapter": 5,
+        "id": 811,
+        "apiId": "LAM.5"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 1,
+        "id": 812,
+        "apiId": "EZK.1"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 2,
+        "id": 813,
+        "apiId": "EZK.2"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 3,
+        "id": 814,
+        "apiId": "EZK.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-30",
+    "passage": "Ezequiel 4–8",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 4,
+        "id": 815,
+        "apiId": "EZK.4"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 5,
+        "id": 816,
+        "apiId": "EZK.5"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 6,
+        "id": 817,
+        "apiId": "EZK.6"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 7,
+        "id": 818,
+        "apiId": "EZK.7"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 8,
+        "id": 819,
+        "apiId": "EZK.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-08-31",
+    "passage": "Ezequiel 9–13",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 9,
+        "id": 820,
+        "apiId": "EZK.9"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 10,
+        "id": 821,
+        "apiId": "EZK.10"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 11,
+        "id": 822,
+        "apiId": "EZK.11"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 12,
+        "id": 823,
+        "apiId": "EZK.12"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 13,
+        "id": 824,
+        "apiId": "EZK.13"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-01",
+    "passage": "Ezequiel 14–16",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 14,
+        "id": 825,
+        "apiId": "EZK.14"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 15,
+        "id": 826,
+        "apiId": "EZK.15"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 16,
+        "id": 827,
+        "apiId": "EZK.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-02",
+    "passage": "Ezequiel 17–21",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 17,
+        "id": 828,
+        "apiId": "EZK.17"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 18,
+        "id": 829,
+        "apiId": "EZK.18"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 19,
+        "id": 830,
+        "apiId": "EZK.19"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 20,
+        "id": 831,
+        "apiId": "EZK.20"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 21,
+        "id": 832,
+        "apiId": "EZK.21"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-03",
+    "passage": "Ezequiel 22–26",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 22,
+        "id": 833,
+        "apiId": "EZK.22"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 23,
+        "id": 834,
+        "apiId": "EZK.23"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 24,
+        "id": 835,
+        "apiId": "EZK.24"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 25,
+        "id": 836,
+        "apiId": "EZK.25"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 26,
+        "id": 837,
+        "apiId": "EZK.26"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-06",
+    "passage": "Ezequiel 27–31",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 27,
+        "id": 838,
+        "apiId": "EZK.27"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 28,
+        "id": 839,
+        "apiId": "EZK.28"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 29,
+        "id": 840,
+        "apiId": "EZK.29"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 30,
+        "id": 841,
+        "apiId": "EZK.30"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 31,
+        "id": 842,
+        "apiId": "EZK.31"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-07",
+    "passage": "Ezequiel 32–36",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 32,
+        "id": 843,
+        "apiId": "EZK.32"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 33,
+        "id": 844,
+        "apiId": "EZK.33"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 34,
+        "id": 845,
+        "apiId": "EZK.34"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 35,
+        "id": 846,
+        "apiId": "EZK.35"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 36,
+        "id": 847,
+        "apiId": "EZK.36"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-08",
+    "passage": "Ezequiel 37–41",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 37,
+        "id": 848,
+        "apiId": "EZK.37"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 38,
+        "id": 849,
+        "apiId": "EZK.38"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 39,
+        "id": 850,
+        "apiId": "EZK.39"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 40,
+        "id": 851,
+        "apiId": "EZK.40"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 41,
+        "id": 852,
+        "apiId": "EZK.41"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-09",
+    "passage": "Ezequiel 42–46",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 42,
+        "id": 853,
+        "apiId": "EZK.42"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 43,
+        "id": 854,
+        "apiId": "EZK.43"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 44,
+        "id": 855,
+        "apiId": "EZK.44"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 45,
+        "id": 856,
+        "apiId": "EZK.45"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 46,
+        "id": 857,
+        "apiId": "EZK.46"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-10",
+    "passage": "Ezequiel 47–48; Joel 1–3",
+    "chapters": [
+      {
+        "book": "Ezequiel",
+        "chapter": 47,
+        "id": 858,
+        "apiId": "EZK.47"
+      },
+      {
+        "book": "Ezequiel",
+        "chapter": 48,
+        "id": 859,
+        "apiId": "EZK.48"
+      },
+      {
+        "book": "Joel",
+        "chapter": 1,
+        "id": 860,
+        "apiId": "JOL.1"
+      },
+      {
+        "book": "Joel",
+        "chapter": 2,
+        "id": 861,
+        "apiId": "JOL.2"
+      },
+      {
+        "book": "Joel",
+        "chapter": 3,
+        "id": 862,
+        "apiId": "JOL.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-13",
+    "passage": "Daniel 1–4",
+    "chapters": [
+      {
+        "book": "Daniel",
+        "chapter": 1,
+        "id": 863,
+        "apiId": "DAN.1"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 2,
+        "id": 864,
+        "apiId": "DAN.2"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 3,
+        "id": 865,
+        "apiId": "DAN.3"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 4,
+        "id": 866,
+        "apiId": "DAN.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-14",
+    "passage": "Daniel 5–8",
+    "chapters": [
+      {
+        "book": "Daniel",
+        "chapter": 5,
+        "id": 867,
+        "apiId": "DAN.5"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 6,
+        "id": 868,
+        "apiId": "DAN.6"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 7,
+        "id": 869,
+        "apiId": "DAN.7"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 8,
+        "id": 870,
+        "apiId": "DAN.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-15",
+    "passage": "Daniel 9–12",
+    "chapters": [
+      {
+        "book": "Daniel",
+        "chapter": 9,
+        "id": 871,
+        "apiId": "DAN.9"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 10,
+        "id": 872,
+        "apiId": "DAN.10"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 11,
+        "id": 873,
+        "apiId": "DAN.11"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 12,
+        "id": 874,
+        "apiId": "DAN.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-16",
+    "passage": "Esdras 1–4",
+    "chapters": [
+      {
+        "book": "Esdras",
+        "chapter": 1,
+        "id": 875,
+        "apiId": "EZR.1"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 2,
+        "id": 876,
+        "apiId": "EZR.2"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 3,
+        "id": 877,
+        "apiId": "EZR.3"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 4,
+        "id": 878,
+        "apiId": "EZR.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-17",
+    "passage": "Esdras 5–6; Salmos 137; Ageu 1–2; Zacarias 1",
+    "chapters": [
+      {
+        "book": "Esdras",
+        "chapter": 5,
+        "id": 879,
+        "apiId": "EZR.5"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 6,
+        "id": 880,
+        "apiId": "EZR.6"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 137,
+        "id": 881,
+        "apiId": "PSA.137"
+      },
+      {
+        "book": "Ageu",
+        "chapter": 1,
+        "id": 882,
+        "apiId": "HAG.1"
+      },
+      {
+        "book": "Ageu",
+        "chapter": 2,
+        "id": 883,
+        "apiId": "HAG.2"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 1,
+        "id": 884,
+        "apiId": "ZEC.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-20",
+    "passage": "Zacarias 2–9",
+    "chapters": [
+      {
+        "book": "Zacarias",
+        "chapter": 2,
+        "id": 885,
+        "apiId": "ZEC.2"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 3,
+        "id": 886,
+        "apiId": "ZEC.3"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 4,
+        "id": 887,
+        "apiId": "ZEC.4"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 5,
+        "id": 888,
+        "apiId": "ZEC.5"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 6,
+        "id": 889,
+        "apiId": "ZEC.6"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 7,
+        "id": 890,
+        "apiId": "ZEC.7"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 8,
+        "id": 891,
+        "apiId": "ZEC.8"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 9,
+        "id": 892,
+        "apiId": "ZEC.9"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-21",
+    "passage": "Zacarias 10–14; Ester 1–3",
+    "chapters": [
+      {
+        "book": "Zacarias",
+        "chapter": 10,
+        "id": 893,
+        "apiId": "ZEC.10"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 11,
+        "id": 894,
+        "apiId": "ZEC.11"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 12,
+        "id": 895,
+        "apiId": "ZEC.12"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 13,
+        "id": 896,
+        "apiId": "ZEC.13"
+      },
+      {
+        "book": "Zacarias",
+        "chapter": 14,
+        "id": 897,
+        "apiId": "ZEC.14"
+      },
+      {
+        "book": "Ester",
+        "chapter": 1,
+        "id": 898,
+        "apiId": "EST.1"
+      },
+      {
+        "book": "Ester",
+        "chapter": 2,
+        "id": 899,
+        "apiId": "EST.2"
+      },
+      {
+        "book": "Ester",
+        "chapter": 3,
+        "id": 900,
+        "apiId": "EST.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-22",
+    "passage": "Ester 4–10",
+    "chapters": [
+      {
+        "book": "Ester",
+        "chapter": 4,
+        "id": 901,
+        "apiId": "EST.4"
+      },
+      {
+        "book": "Ester",
+        "chapter": 5,
+        "id": 902,
+        "apiId": "EST.5"
+      },
+      {
+        "book": "Ester",
+        "chapter": 6,
+        "id": 903,
+        "apiId": "EST.6"
+      },
+      {
+        "book": "Ester",
+        "chapter": 7,
+        "id": 904,
+        "apiId": "EST.7"
+      },
+      {
+        "book": "Ester",
+        "chapter": 8,
+        "id": 905,
+        "apiId": "EST.8"
+      },
+      {
+        "book": "Ester",
+        "chapter": 9,
+        "id": 906,
+        "apiId": "EST.9"
+      },
+      {
+        "book": "Ester",
+        "chapter": 10,
+        "id": 907,
+        "apiId": "EST.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-23",
+    "passage": "Esdras 7–10",
+    "chapters": [
+      {
+        "book": "Esdras",
+        "chapter": 7,
+        "id": 908,
+        "apiId": "EZR.7"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 8,
+        "id": 909,
+        "apiId": "EZR.8"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 9,
+        "id": 910,
+        "apiId": "EZR.9"
+      },
+      {
+        "book": "Esdras",
+        "chapter": 10,
+        "id": 911,
+        "apiId": "EZR.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-24",
+    "passage": "Neemias 1–4",
+    "chapters": [
+      {
+        "book": "Neemias",
+        "chapter": 1,
+        "id": 912,
+        "apiId": "NEH.1"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 2,
+        "id": 913,
+        "apiId": "NEH.2"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 3,
+        "id": 914,
+        "apiId": "NEH.3"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 4,
+        "id": 915,
+        "apiId": "NEH.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-27",
+    "passage": "Neemias 5–7",
+    "chapters": [
+      {
+        "book": "Neemias",
+        "chapter": 5,
+        "id": 916,
+        "apiId": "NEH.5"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 6,
+        "id": 917,
+        "apiId": "NEH.6"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 7,
+        "id": 918,
+        "apiId": "NEH.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-28",
+    "passage": "Neemias 8–11",
+    "chapters": [
+      {
+        "book": "Neemias",
+        "chapter": 8,
+        "id": 919,
+        "apiId": "NEH.8"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 9,
+        "id": 920,
+        "apiId": "NEH.9"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 10,
+        "id": 921,
+        "apiId": "NEH.10"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 11,
+        "id": 922,
+        "apiId": "NEH.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-29",
+    "passage": "Neemias 12–13; Salmos 126; Malaquias 1–4",
+    "chapters": [
+      {
+        "book": "Neemias",
+        "chapter": 12,
+        "id": 923,
+        "apiId": "NEH.12"
+      },
+      {
+        "book": "Neemias",
+        "chapter": 13,
+        "id": 924,
+        "apiId": "NEH.13"
+      },
+      {
+        "book": "Salmos",
+        "chapter": 126,
+        "id": 925,
+        "apiId": "PSA.126"
+      },
+      {
+        "book": "Malaquias",
+        "chapter": 1,
+        "id": 926,
+        "apiId": "MAL.1"
+      },
+      {
+        "book": "Malaquias",
+        "chapter": 2,
+        "id": 927,
+        "apiId": "MAL.2"
+      },
+      {
+        "book": "Malaquias",
+        "chapter": 3,
+        "id": 928,
+        "apiId": "MAL.3"
+      },
+      {
+        "book": "Malaquias",
+        "chapter": 4,
+        "id": 929,
+        "apiId": "MAL.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-30",
+    "passage": "Lucas 1; João 1",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 1,
+        "id": 930,
+        "apiId": "LUK.1"
+      },
+      {
+        "book": "João",
+        "chapter": 1,
+        "id": 931,
+        "apiId": "JHN.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-01",
+    "passage": "Mateus 1; Lucas 2; Mateus 2",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 1,
+        "id": 932,
+        "apiId": "MAT.1"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 2,
+        "id": 933,
+        "apiId": "LUK.2"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 2,
+        "id": 934,
+        "apiId": "MAT.2"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-04",
+    "passage": "Mateus 3; Marcos 1; Lucas 3",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 3,
+        "id": 935,
+        "apiId": "MAT.3"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 1,
+        "id": 936,
+        "apiId": "MRK.1"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 3,
+        "id": 937,
+        "apiId": "LUK.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-05",
+    "passage": "Mateus 4; Lucas 4–5",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 4,
+        "id": 938,
+        "apiId": "MAT.4"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 4,
+        "id": 939,
+        "apiId": "LUK.4"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 5,
+        "id": 940,
+        "apiId": "LUK.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-06",
+    "passage": "João 2–4",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 2,
+        "id": 941,
+        "apiId": "JHN.2"
+      },
+      {
+        "book": "João",
+        "chapter": 3,
+        "id": 942,
+        "apiId": "JHN.3"
+      },
+      {
+        "book": "João",
+        "chapter": 4,
+        "id": 943,
+        "apiId": "JHN.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-07",
+    "passage": "Mateus 8; Marcos 2; João 5",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 8,
+        "id": 944,
+        "apiId": "MAT.8"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 2,
+        "id": 945,
+        "apiId": "MRK.2"
+      },
+      {
+        "book": "João",
+        "chapter": 5,
+        "id": 946,
+        "apiId": "JHN.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-08",
+    "passage": "Mateus 12; Marcos 3; Lucas 6",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 12,
+        "id": 947,
+        "apiId": "MAT.12"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 3,
+        "id": 948,
+        "apiId": "MRK.3"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 6,
+        "id": 949,
+        "apiId": "LUK.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-11",
+    "passage": "Mateus 5–7",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 5,
+        "id": 950,
+        "apiId": "MAT.5"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 6,
+        "id": 951,
+        "apiId": "MAT.6"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 7,
+        "id": 952,
+        "apiId": "MAT.7"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-12",
+    "passage": "Mateus 9; Lucas 7; Mateus 11",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 9,
+        "id": 953,
+        "apiId": "MAT.9"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 7,
+        "id": 954,
+        "apiId": "LUK.7"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 11,
+        "id": 955,
+        "apiId": "MAT.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-13",
+    "passage": "Lucas 11; Mateus 13; Lucas 8",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 11,
+        "id": 956,
+        "apiId": "LUK.11"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 13,
+        "id": 957,
+        "apiId": "MAT.13"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 8,
+        "id": 958,
+        "apiId": "LUK.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-14",
+    "passage": "Marcos 4–5; Mateus 10",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 4,
+        "id": 959,
+        "apiId": "MRK.4"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 5,
+        "id": 960,
+        "apiId": "MRK.5"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 10,
+        "id": 961,
+        "apiId": "MAT.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-15",
+    "passage": "Mateus 14; Marcos 6; Lucas 9",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 14,
+        "id": 962,
+        "apiId": "MAT.14"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 6,
+        "id": 963,
+        "apiId": "MRK.6"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 9,
+        "id": 964,
+        "apiId": "LUK.9"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-18",
+    "passage": "João 6; Mateus 15",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 6,
+        "id": 965,
+        "apiId": "JHN.6"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 15,
+        "id": 966,
+        "apiId": "MAT.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-19",
+    "passage": "Marcos 7; Mateus 16; Marcos 8",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 7,
+        "id": 967,
+        "apiId": "MRK.7"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 16,
+        "id": 968,
+        "apiId": "MAT.16"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 8,
+        "id": 969,
+        "apiId": "MRK.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-20",
+    "passage": "Mateus 17; Marcos 9; Mateus 18",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 17,
+        "id": 970,
+        "apiId": "MAT.17"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 9,
+        "id": 971,
+        "apiId": "MRK.9"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 18,
+        "id": 972,
+        "apiId": "MAT.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-21",
+    "passage": "João 7–9",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 7,
+        "id": 973,
+        "apiId": "JHN.7"
+      },
+      {
+        "book": "João",
+        "chapter": 8,
+        "id": 974,
+        "apiId": "JHN.8"
+      },
+      {
+        "book": "João",
+        "chapter": 9,
+        "id": 975,
+        "apiId": "JHN.9"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-22",
+    "passage": "João 10; Lucas 10, 12",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 10,
+        "id": 976,
+        "apiId": "JHN.10"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 10,
+        "id": 977,
+        "apiId": "LUK.10"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 12,
+        "id": 978,
+        "apiId": "LUK.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-25",
+    "passage": "Lucas 13–15",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 13,
+        "id": 979,
+        "apiId": "LUK.13"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 14,
+        "id": 980,
+        "apiId": "LUK.14"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 15,
+        "id": 981,
+        "apiId": "LUK.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-26",
+    "passage": "Lucas 16–17; João 11",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 16,
+        "id": 982,
+        "apiId": "LUK.16"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 17,
+        "id": 983,
+        "apiId": "LUK.17"
+      },
+      {
+        "book": "João",
+        "chapter": 11,
+        "id": 984,
+        "apiId": "JHN.11"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-27",
+    "passage": "Lucas 18; Mateus 19; Marcos 10",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 18,
+        "id": 985,
+        "apiId": "LUK.18"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 19,
+        "id": 986,
+        "apiId": "MAT.19"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 10,
+        "id": 987,
+        "apiId": "MRK.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-28",
+    "passage": "Mateus 20–21; Lucas 19",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 20,
+        "id": 988,
+        "apiId": "MAT.20"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 21,
+        "id": 989,
+        "apiId": "MAT.21"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 19,
+        "id": 990,
+        "apiId": "LUK.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-10-29",
+    "passage": "Marcos 11; João 12; Mateus 22",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 11,
+        "id": 991,
+        "apiId": "MRK.11"
+      },
+      {
+        "book": "João",
+        "chapter": 12,
+        "id": 992,
+        "apiId": "JHN.12"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 22,
+        "id": 993,
+        "apiId": "MAT.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-01",
+    "passage": "Marcos 12; Mateus 23; Lucas 20",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 12,
+        "id": 994,
+        "apiId": "MRK.12"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 23,
+        "id": 995,
+        "apiId": "MAT.23"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 20,
+        "id": 996,
+        "apiId": "LUK.20"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-02",
+    "passage": "Lucas 21; Marcos 13; Mateus 24",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 21,
+        "id": 997,
+        "apiId": "LUK.21"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 13,
+        "id": 998,
+        "apiId": "MRK.13"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 24,
+        "id": 999,
+        "apiId": "MAT.24"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-03",
+    "passage": "Mateus 25–26",
+    "chapters": [
+      {
+        "book": "Mateus",
+        "chapter": 25,
+        "id": 1000,
+        "apiId": "MAT.25"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 26,
+        "id": 1001,
+        "apiId": "MAT.26"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-04",
+    "passage": "Marcos 14; Lucas 22",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 14,
+        "id": 1002,
+        "apiId": "MRK.14"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 22,
+        "id": 1003,
+        "apiId": "LUK.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-05",
+    "passage": "João 13–15",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 13,
+        "id": 1004,
+        "apiId": "JHN.13"
+      },
+      {
+        "book": "João",
+        "chapter": 14,
+        "id": 1005,
+        "apiId": "JHN.14"
+      },
+      {
+        "book": "João",
+        "chapter": 15,
+        "id": 1006,
+        "apiId": "JHN.15"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-08",
+    "passage": "João 16–17; Mateus 27",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 16,
+        "id": 1007,
+        "apiId": "JHN.16"
+      },
+      {
+        "book": "João",
+        "chapter": 17,
+        "id": 1008,
+        "apiId": "JHN.17"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 27,
+        "id": 1009,
+        "apiId": "MAT.27"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-09",
+    "passage": "Marcos 15; Lucas 23; João 18",
+    "chapters": [
+      {
+        "book": "Marcos",
+        "chapter": 15,
+        "id": 1010,
+        "apiId": "MRK.15"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 23,
+        "id": 1011,
+        "apiId": "LUK.23"
+      },
+      {
+        "book": "João",
+        "chapter": 18,
+        "id": 1012,
+        "apiId": "JHN.18"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-10",
+    "passage": "João 19; Mateus 28; Marcos 16",
+    "chapters": [
+      {
+        "book": "João",
+        "chapter": 19,
+        "id": 1013,
+        "apiId": "JHN.19"
+      },
+      {
+        "book": "Mateus",
+        "chapter": 28,
+        "id": 1014,
+        "apiId": "MAT.28"
+      },
+      {
+        "book": "Marcos",
+        "chapter": 16,
+        "id": 1015,
+        "apiId": "MRK.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-11",
+    "passage": "Lucas 24; João 20–21",
+    "chapters": [
+      {
+        "book": "Lucas",
+        "chapter": 24,
+        "id": 1016,
+        "apiId": "LUK.24"
+      },
+      {
+        "book": "João",
+        "chapter": 20,
+        "id": 1017,
+        "apiId": "JHN.20"
+      },
+      {
+        "book": "João",
+        "chapter": 21,
+        "id": 1018,
+        "apiId": "JHN.21"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-12",
+    "passage": "Atos 1–3",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 1,
+        "id": 1019,
+        "apiId": "ACT.1"
+      },
+      {
+        "book": "Atos",
+        "chapter": 2,
+        "id": 1020,
+        "apiId": "ACT.2"
+      },
+      {
+        "book": "Atos",
+        "chapter": 3,
+        "id": 1021,
+        "apiId": "ACT.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-15",
+    "passage": "Atos 4–6",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 4,
+        "id": 1022,
+        "apiId": "ACT.4"
+      },
+      {
+        "book": "Atos",
+        "chapter": 5,
+        "id": 1023,
+        "apiId": "ACT.5"
+      },
+      {
+        "book": "Atos",
+        "chapter": 6,
+        "id": 1024,
+        "apiId": "ACT.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-16",
+    "passage": "Atos 7–9",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 7,
+        "id": 1025,
+        "apiId": "ACT.7"
+      },
+      {
+        "book": "Atos",
+        "chapter": 8,
+        "id": 1026,
+        "apiId": "ACT.8"
+      },
+      {
+        "book": "Atos",
+        "chapter": 9,
+        "id": 1027,
+        "apiId": "ACT.9"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-17",
+    "passage": "Atos 10–13",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 10,
+        "id": 1028,
+        "apiId": "ACT.10"
+      },
+      {
+        "book": "Atos",
+        "chapter": 11,
+        "id": 1029,
+        "apiId": "ACT.11"
+      },
+      {
+        "book": "Atos",
+        "chapter": 12,
+        "id": 1030,
+        "apiId": "ACT.12"
+      },
+      {
+        "book": "Atos",
+        "chapter": 13,
+        "id": 1031,
+        "apiId": "ACT.13"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-18",
+    "passage": "Atos 14; Tiago 1–4",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 14,
+        "id": 1032,
+        "apiId": "ACT.14"
+      },
+      {
+        "book": "Tiago",
+        "chapter": 1,
+        "id": 1033,
+        "apiId": "JAS.1"
+      },
+      {
+        "book": "Tiago",
+        "chapter": 2,
+        "id": 1034,
+        "apiId": "JAS.2"
+      },
+      {
+        "book": "Tiago",
+        "chapter": 3,
+        "id": 1035,
+        "apiId": "JAS.3"
+      },
+      {
+        "book": "Tiago",
+        "chapter": 4,
+        "id": 1036,
+        "apiId": "JAS.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-19",
+    "passage": "Tiago 5; Atos 15–16; Gálatas 1",
+    "chapters": [
+      {
+        "book": "Tiago",
+        "chapter": 5,
+        "id": 1037,
+        "apiId": "JAS.5"
+      },
+      {
+        "book": "Atos",
+        "chapter": 15,
+        "id": 1038,
+        "apiId": "ACT.15"
+      },
+      {
+        "book": "Atos",
+        "chapter": 16,
+        "id": 1039,
+        "apiId": "ACT.16"
+      },
+      {
+        "book": "Gálatas",
+        "chapter": 1,
+        "id": 1040,
+        "apiId": "GAL.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-22",
+    "passage": "Gálatas 2–6",
+    "chapters": [
+      {
+        "book": "Gálatas",
+        "chapter": 2,
+        "id": 1041,
+        "apiId": "GAL.2"
+      },
+      {
+        "book": "Gálatas",
+        "chapter": 3,
+        "id": 1042,
+        "apiId": "GAL.3"
+      },
+      {
+        "book": "Gálatas",
+        "chapter": 4,
+        "id": 1043,
+        "apiId": "GAL.4"
+      },
+      {
+        "book": "Gálatas",
+        "chapter": 5,
+        "id": 1044,
+        "apiId": "GAL.5"
+      },
+      {
+        "book": "Gálatas",
+        "chapter": 6,
+        "id": 1045,
+        "apiId": "GAL.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-23",
+    "passage": "Atos 17; 1 Tessalonicenses 1–5",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 17,
+        "id": 1046,
+        "apiId": "ACT.17"
+      },
+      {
+        "book": "1 Tessalonicenses",
+        "chapter": 1,
+        "id": 1047,
+        "apiId": "1TH.1"
+      },
+      {
+        "book": "1 Tessalonicenses",
+        "chapter": 2,
+        "id": 1048,
+        "apiId": "1TH.2"
+      },
+      {
+        "book": "1 Tessalonicenses",
+        "chapter": 3,
+        "id": 1049,
+        "apiId": "1TH.3"
+      },
+      {
+        "book": "1 Tessalonicenses",
+        "chapter": 4,
+        "id": 1050,
+        "apiId": "1TH.4"
+      },
+      {
+        "book": "1 Tessalonicenses",
+        "chapter": 5,
+        "id": 1051,
+        "apiId": "1TH.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-24",
+    "passage": "2 Tessalonicenses 1–3; Atos 18–19",
+    "chapters": [
+      {
+        "book": "2 Tessalonicenses",
+        "chapter": 1,
+        "id": 1052,
+        "apiId": "2TH.1"
+      },
+      {
+        "book": "2 Tessalonicenses",
+        "chapter": 2,
+        "id": 1053,
+        "apiId": "2TH.2"
+      },
+      {
+        "book": "2 Tessalonicenses",
+        "chapter": 3,
+        "id": 1054,
+        "apiId": "2TH.3"
+      },
+      {
+        "book": "Atos",
+        "chapter": 18,
+        "id": 1055,
+        "apiId": "ACT.18"
+      },
+      {
+        "book": "Atos",
+        "chapter": 19,
+        "id": 1056,
+        "apiId": "ACT.19"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-25",
+    "passage": "1 Coríntios 1–4",
+    "chapters": [
+      {
+        "book": "1 Coríntios",
+        "chapter": 1,
+        "id": 1057,
+        "apiId": "1CO.1"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 2,
+        "id": 1058,
+        "apiId": "1CO.2"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 3,
+        "id": 1059,
+        "apiId": "1CO.3"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 4,
+        "id": 1060,
+        "apiId": "1CO.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-26",
+    "passage": "1 Coríntios 5–8",
+    "chapters": [
+      {
+        "book": "1 Coríntios",
+        "chapter": 5,
+        "id": 1061,
+        "apiId": "1CO.5"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 6,
+        "id": 1062,
+        "apiId": "1CO.6"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 7,
+        "id": 1063,
+        "apiId": "1CO.7"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 8,
+        "id": 1064,
+        "apiId": "1CO.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-29",
+    "passage": "1 Coríntios 9–12",
+    "chapters": [
+      {
+        "book": "1 Coríntios",
+        "chapter": 9,
+        "id": 1065,
+        "apiId": "1CO.9"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 10,
+        "id": 1066,
+        "apiId": "1CO.10"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 11,
+        "id": 1067,
+        "apiId": "1CO.11"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 12,
+        "id": 1068,
+        "apiId": "1CO.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-11-30",
+    "passage": "1 Coríntios 13–16",
+    "chapters": [
+      {
+        "book": "1 Coríntios",
+        "chapter": 13,
+        "id": 1069,
+        "apiId": "1CO.13"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 14,
+        "id": 1070,
+        "apiId": "1CO.14"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 15,
+        "id": 1071,
+        "apiId": "1CO.15"
+      },
+      {
+        "book": "1 Coríntios",
+        "chapter": 16,
+        "id": 1072,
+        "apiId": "1CO.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-01",
+    "passage": "2 Coríntios 1–6",
+    "chapters": [
+      {
+        "book": "2 Coríntios",
+        "chapter": 1,
+        "id": 1073,
+        "apiId": "2CO.1"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 2,
+        "id": 1074,
+        "apiId": "2CO.2"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 3,
+        "id": 1075,
+        "apiId": "2CO.3"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 4,
+        "id": 1076,
+        "apiId": "2CO.4"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 5,
+        "id": 1077,
+        "apiId": "2CO.5"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 6,
+        "id": 1078,
+        "apiId": "2CO.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-02",
+    "passage": "2 Coríntios 7–12",
+    "chapters": [
+      {
+        "book": "2 Coríntios",
+        "chapter": 7,
+        "id": 1079,
+        "apiId": "2CO.7"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 8,
+        "id": 1080,
+        "apiId": "2CO.8"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 9,
+        "id": 1081,
+        "apiId": "2CO.9"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 10,
+        "id": 1082,
+        "apiId": "2CO.10"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 11,
+        "id": 1083,
+        "apiId": "2CO.11"
+      },
+      {
+        "book": "2 Coríntios",
+        "chapter": 12,
+        "id": 1084,
+        "apiId": "2CO.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-03",
+    "passage": "2 Coríntios 13; Romanos 1–4",
+    "chapters": [
+      {
+        "book": "2 Coríntios",
+        "chapter": 13,
+        "id": 1085,
+        "apiId": "2CO.13"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 1,
+        "id": 1086,
+        "apiId": "ROM.1"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 2,
+        "id": 1087,
+        "apiId": "ROM.2"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 3,
+        "id": 1088,
+        "apiId": "ROM.3"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 4,
+        "id": 1089,
+        "apiId": "ROM.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-06",
+    "passage": "Romanos 5–8",
+    "chapters": [
+      {
+        "book": "Romanos",
+        "chapter": 5,
+        "id": 1090,
+        "apiId": "ROM.5"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 6,
+        "id": 1091,
+        "apiId": "ROM.6"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 7,
+        "id": 1092,
+        "apiId": "ROM.7"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 8,
+        "id": 1093,
+        "apiId": "ROM.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-07",
+    "passage": "Romanos 9–12",
+    "chapters": [
+      {
+        "book": "Romanos",
+        "chapter": 9,
+        "id": 1094,
+        "apiId": "ROM.9"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 10,
+        "id": 1095,
+        "apiId": "ROM.10"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 11,
+        "id": 1096,
+        "apiId": "ROM.11"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 12,
+        "id": 1097,
+        "apiId": "ROM.12"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-08",
+    "passage": "Romanos 13–16",
+    "chapters": [
+      {
+        "book": "Romanos",
+        "chapter": 13,
+        "id": 1098,
+        "apiId": "ROM.13"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 14,
+        "id": 1099,
+        "apiId": "ROM.14"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 15,
+        "id": 1100,
+        "apiId": "ROM.15"
+      },
+      {
+        "book": "Romanos",
+        "chapter": 16,
+        "id": 1101,
+        "apiId": "ROM.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-09",
+    "passage": "Atos 20–22",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 20,
+        "id": 1102,
+        "apiId": "ACT.20"
+      },
+      {
+        "book": "Atos",
+        "chapter": 21,
+        "id": 1103,
+        "apiId": "ACT.21"
+      },
+      {
+        "book": "Atos",
+        "chapter": 22,
+        "id": 1104,
+        "apiId": "ACT.22"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-10",
+    "passage": "Atos 23–25",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 23,
+        "id": 1105,
+        "apiId": "ACT.23"
+      },
+      {
+        "book": "Atos",
+        "chapter": 24,
+        "id": 1106,
+        "apiId": "ACT.24"
+      },
+      {
+        "book": "Atos",
+        "chapter": 25,
+        "id": 1107,
+        "apiId": "ACT.25"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-13",
+    "passage": "Atos 26–28",
+    "chapters": [
+      {
+        "book": "Atos",
+        "chapter": 26,
+        "id": 1108,
+        "apiId": "ACT.26"
+      },
+      {
+        "book": "Atos",
+        "chapter": 27,
+        "id": 1109,
+        "apiId": "ACT.27"
+      },
+      {
+        "book": "Atos",
+        "chapter": 28,
+        "id": 1110,
+        "apiId": "ACT.28"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-14",
+    "passage": "Colossenses 1–4; Filemom 1",
+    "chapters": [
+      {
+        "book": "Colossenses",
+        "chapter": 1,
+        "id": 1111,
+        "apiId": "COL.1"
+      },
+      {
+        "book": "Colossenses",
+        "chapter": 2,
+        "id": 1112,
+        "apiId": "COL.2"
+      },
+      {
+        "book": "Colossenses",
+        "chapter": 3,
+        "id": 1113,
+        "apiId": "COL.3"
+      },
+      {
+        "book": "Colossenses",
+        "chapter": 4,
+        "id": 1114,
+        "apiId": "COL.4"
+      },
+      {
+        "book": "Filemom",
+        "chapter": 1,
+        "id": 1115,
+        "apiId": "PHM.1"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-15",
+    "passage": "Efésios 1–5",
+    "chapters": [
+      {
+        "book": "Efésios",
+        "chapter": 1,
+        "id": 1116,
+        "apiId": "EPH.1"
+      },
+      {
+        "book": "Efésios",
+        "chapter": 2,
+        "id": 1117,
+        "apiId": "EPH.2"
+      },
+      {
+        "book": "Efésios",
+        "chapter": 3,
+        "id": 1118,
+        "apiId": "EPH.3"
+      },
+      {
+        "book": "Efésios",
+        "chapter": 4,
+        "id": 1119,
+        "apiId": "EPH.4"
+      },
+      {
+        "book": "Efésios",
+        "chapter": 5,
+        "id": 1120,
+        "apiId": "EPH.5"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-16",
+    "passage": "Efésios 6; Filipenses 1–4",
+    "chapters": [
+      {
+        "book": "Efésios",
+        "chapter": 6,
+        "id": 1121,
+        "apiId": "EPH.6"
+      },
+      {
+        "book": "Filipenses",
+        "chapter": 1,
+        "id": 1122,
+        "apiId": "PHP.1"
+      },
+      {
+        "book": "Filipenses",
+        "chapter": 2,
+        "id": 1123,
+        "apiId": "PHP.2"
+      },
+      {
+        "book": "Filipenses",
+        "chapter": 3,
+        "id": 1124,
+        "apiId": "PHP.3"
+      },
+      {
+        "book": "Filipenses",
+        "chapter": 4,
+        "id": 1125,
+        "apiId": "PHP.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-17",
+    "passage": "1 Timóteo 1–6",
+    "chapters": [
+      {
+        "book": "1 Timóteo",
+        "chapter": 1,
+        "id": 1126,
+        "apiId": "1TI.1"
+      },
+      {
+        "book": "1 Timóteo",
+        "chapter": 2,
+        "id": 1127,
+        "apiId": "1TI.2"
+      },
+      {
+        "book": "1 Timóteo",
+        "chapter": 3,
+        "id": 1128,
+        "apiId": "1TI.3"
+      },
+      {
+        "book": "1 Timóteo",
+        "chapter": 4,
+        "id": 1129,
+        "apiId": "1TI.4"
+      },
+      {
+        "book": "1 Timóteo",
+        "chapter": 5,
+        "id": 1130,
+        "apiId": "1TI.5"
+      },
+      {
+        "book": "1 Timóteo",
+        "chapter": 6,
+        "id": 1131,
+        "apiId": "1TI.6"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-20",
+    "passage": "Tito 1–3; 1 Pedro 1–3",
+    "chapters": [
+      {
+        "book": "Tito",
+        "chapter": 1,
+        "id": 1132,
+        "apiId": "TIT.1"
+      },
+      {
+        "book": "Tito",
+        "chapter": 2,
+        "id": 1133,
+        "apiId": "TIT.2"
+      },
+      {
+        "book": "Tito",
+        "chapter": 3,
+        "id": 1134,
+        "apiId": "TIT.3"
+      },
+      {
+        "book": "1 Pedro",
+        "chapter": 1,
+        "id": 1135,
+        "apiId": "1PE.1"
+      },
+      {
+        "book": "1 Pedro",
+        "chapter": 2,
+        "id": 1136,
+        "apiId": "1PE.2"
+      },
+      {
+        "book": "1 Pedro",
+        "chapter": 3,
+        "id": 1137,
+        "apiId": "1PE.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-21",
+    "passage": "1 Pedro 4–5; Hebreus 1–3",
+    "chapters": [
+      {
+        "book": "1 Pedro",
+        "chapter": 4,
+        "id": 1138,
+        "apiId": "1PE.4"
+      },
+      {
+        "book": "1 Pedro",
+        "chapter": 5,
+        "id": 1139,
+        "apiId": "1PE.5"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 1,
+        "id": 1140,
+        "apiId": "HEB.1"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 2,
+        "id": 1141,
+        "apiId": "HEB.2"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 3,
+        "id": 1142,
+        "apiId": "HEB.3"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-22",
+    "passage": "Hebreus 4–8",
+    "chapters": [
+      {
+        "book": "Hebreus",
+        "chapter": 4,
+        "id": 1143,
+        "apiId": "HEB.4"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 5,
+        "id": 1144,
+        "apiId": "HEB.5"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 6,
+        "id": 1145,
+        "apiId": "HEB.6"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 7,
+        "id": 1146,
+        "apiId": "HEB.7"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 8,
+        "id": 1147,
+        "apiId": "HEB.8"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-23",
+    "passage": "Hebreus 9–13",
+    "chapters": [
+      {
+        "book": "Hebreus",
+        "chapter": 9,
+        "id": 1148,
+        "apiId": "HEB.9"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 10,
+        "id": 1149,
+        "apiId": "HEB.10"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 11,
+        "id": 1150,
+        "apiId": "HEB.11"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 12,
+        "id": 1151,
+        "apiId": "HEB.12"
+      },
+      {
+        "book": "Hebreus",
+        "chapter": 13,
+        "id": 1152,
+        "apiId": "HEB.13"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-24",
+    "passage": "2 Timóteo 1–4; 2 Pedro 1–2",
+    "chapters": [
+      {
+        "book": "2 Timóteo",
+        "chapter": 1,
+        "id": 1153,
+        "apiId": "2TI.1"
+      },
+      {
+        "book": "2 Timóteo",
+        "chapter": 2,
+        "id": 1154,
+        "apiId": "2TI.2"
+      },
+      {
+        "book": "2 Timóteo",
+        "chapter": 3,
+        "id": 1155,
+        "apiId": "2TI.3"
+      },
+      {
+        "book": "2 Timóteo",
+        "chapter": 4,
+        "id": 1156,
+        "apiId": "2TI.4"
+      },
+      {
+        "book": "2 Pedro",
+        "chapter": 1,
+        "id": 1157,
+        "apiId": "2PE.1"
+      },
+      {
+        "book": "2 Pedro",
+        "chapter": 2,
+        "id": 1158,
+        "apiId": "2PE.2"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-27",
+    "passage": "2 Pedro 3; Judas 1; 1 João 1–4",
+    "chapters": [
+      {
+        "book": "2 Pedro",
+        "chapter": 3,
+        "id": 1159,
+        "apiId": "2PE.3"
+      },
+      {
+        "book": "Judas",
+        "chapter": 1,
+        "id": 1160,
+        "apiId": "JUD.1"
+      },
+      {
+        "book": "1 João",
+        "chapter": 1,
+        "id": 1161,
+        "apiId": "1JN.1"
+      },
+      {
+        "book": "1 João",
+        "chapter": 2,
+        "id": 1162,
+        "apiId": "1JN.2"
+      },
+      {
+        "book": "1 João",
+        "chapter": 3,
+        "id": 1163,
+        "apiId": "1JN.3"
+      },
+      {
+        "book": "1 João",
+        "chapter": 4,
+        "id": 1164,
+        "apiId": "1JN.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-28",
+    "passage": "1 João 5; 2 João 1; 3 João 1; Apocalipse 1–4",
+    "chapters": [
+      {
+        "book": "1 João",
+        "chapter": 5,
+        "id": 1165,
+        "apiId": "1JN.5"
+      },
+      {
+        "book": "2 João",
+        "chapter": 1,
+        "id": 1166,
+        "apiId": "2JN.1"
+      },
+      {
+        "book": "3 João",
+        "chapter": 1,
+        "id": 1167,
+        "apiId": "3JN.1"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 1,
+        "id": 1168,
+        "apiId": "REV.1"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 2,
+        "id": 1169,
+        "apiId": "REV.2"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 3,
+        "id": 1170,
+        "apiId": "REV.3"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 4,
+        "id": 1171,
+        "apiId": "REV.4"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-29",
+    "passage": "Apocalipse 5–10",
+    "chapters": [
+      {
+        "book": "Apocalipse",
+        "chapter": 5,
+        "id": 1172,
+        "apiId": "REV.5"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 6,
+        "id": 1173,
+        "apiId": "REV.6"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 7,
+        "id": 1174,
+        "apiId": "REV.7"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 8,
+        "id": 1175,
+        "apiId": "REV.8"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 9,
+        "id": 1176,
+        "apiId": "REV.9"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 10,
+        "id": 1177,
+        "apiId": "REV.10"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-30",
+    "passage": "Apocalipse 11–16",
+    "chapters": [
+      {
+        "book": "Apocalipse",
+        "chapter": 11,
+        "id": 1178,
+        "apiId": "REV.11"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 12,
+        "id": 1179,
+        "apiId": "REV.12"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 13,
+        "id": 1180,
+        "apiId": "REV.13"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 14,
+        "id": 1181,
+        "apiId": "REV.14"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 15,
+        "id": 1182,
+        "apiId": "REV.15"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 16,
+        "id": 1183,
+        "apiId": "REV.16"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-31",
+    "passage": "Apocalipse 17–22",
+    "chapters": [
+      {
+        "book": "Apocalipse",
+        "chapter": 17,
+        "id": 1184,
+        "apiId": "REV.17"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 18,
+        "id": 1185,
+        "apiId": "REV.18"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 19,
+        "id": 1186,
+        "apiId": "REV.19"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 20,
+        "id": 1187,
+        "apiId": "REV.20"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 21,
+        "id": 1188,
+        "apiId": "REV.21"
+      },
+      {
+        "book": "Apocalipse",
+        "chapter": 22,
+        "id": 1189,
+        "apiId": "REV.22"
+      }
+    ]
+  }
+]
