@@ -1,3 +1,7 @@
+# Atualização V3 obrigatória
+
+Leia também [docs/V3_LEITURA_E_RANKING.md](../docs/V3_LEITURA_E_RANKING.md). Ele substitui as regras V2 de ranking e 783 perguntas. Aplique a migração 004, solicite ao proprietário o pacote privado entregue nesta conversa, faça revisão das 261 questões e teste o ranking por pontos. Não copie o pacote para o GitHub público. Demo inicial continua permitida; produção depende de licença, curadoria e aceite.
+
 # Handoff Codex — implantação da Jornada Bíblica 2027
 
 ## Objetivo e autorização
