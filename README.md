@@ -1,3 +1,7 @@
+# V3 — atualização vigente
+
+**Leia [docs/V3_LEITURA_E_RANKING.md](docs/V3_LEITURA_E_RANKING.md) primeiro.** A V3 substitui as regras anteriores de perguntas e ranking: uma pergunta por dia, 261 no total; +10 por acerto, -5 por erro e +10 a cada cinco acertos seguidos. Migrações 001–004. Dados privados entregues separadamente; não publicar texto NTLH ou gabarito. As seções abaixo descrevem a V2 e são históricas quando conflitantes.
+
 # Jornada — Bíblia 2027 | V2: leitura guiada e verificação
 
 ## Estado desta entrega
