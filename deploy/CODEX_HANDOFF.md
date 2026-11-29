@@ -7,7 +7,7 @@ Implantar a versão de demonstração da branch main na VPS que já utiliza Cool
 - Repositório: https://github.com/pedrosamuelfeijao/jornada-biblica-2027.git
 - Clonar em diretório de trabalho separado (ou usar checkout existente limpo), confirmar branch main e registrar SHA via git rev-parse HEAD.
 - Ler README.md, ACEITE.md, deploy/COOLIFY.md e Dockerfile. Executar node test.mjs e node --input-type=module --check < app.js (Node 22 recomendado).
-- Se Docker disponível, construir imagem de teste com docker build -t jornada-biblica:homologacao . . Não usar credenciais nessa etapa. Opcionalmente testar container isolado em porta local livre, sem expor diretamente à internet; remover somente o container de teste ao final. Validar /health (HTTP 200, corpo ok), /, /app.js, /logic.mjs e /plan.js.
+- Se Docker disponível, construir imagem de teste com `docker build -t jornada-biblica:homologacao .`. Não usar credenciais nessa etapa. Opcionalmente testar container isolado em porta local livre, sem expor diretamente à internet; remover somente o container de teste ao final. Validar /health (HTTP 200, corpo ok), /, /app.js, /logic.mjs e /plan.js.
 - Não executar docker system prune, compose down de projetos existentes ou reiniciar serviços compartilhados.
 
 ## 2. Deploy via Coolify
