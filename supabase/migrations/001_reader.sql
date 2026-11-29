@@ -46,5 +46,5 @@ create function public.journey_answer(p_day date,p_question bigint,p_choice int)
  return jsonb_build_object('correct',ok,'evidence',case when ok then q.evidence else null end);
 end $$;
 create function public.journey_ranking() returns table(position bigint,nickname text,chapters bigint,days bigint) language sql stable security definer set search_path='' as $$ select rank() over(order by count(c.chapter_id) desc),p.nickname,count(c.chapter_id),count(distinct v.day) from public.journey_profiles p left join public.journey_verified v on v.user_id=p.user_id left join public.journey_chapters c on c.day=v.day where p.visible and auth.uid() is not null group by p.user_id,p.nickname order by 1,2 $$;
-revoke all on function public.journey_finish(date),public.journey_quiz(date),public.journey_answer(date,bigint,int),public.journey_ranking() from public,anon;
-grant execute on function public.journey_finish(date),public.journey_quiz(date),public.journey_answer(date,bigint,int),public.journey_ranking() to authenticated;
+revoke all on function public.journey_finish(date,int),public.journey_quiz(date),public.journey_answer(date,bigint,int),public.journey_ranking() from public,anon;
+grant execute on function public.journey_finish(date,int),public.journey_quiz(date),public.journey_answer(date,bigint,int),public.journey_ranking() to authenticated;
